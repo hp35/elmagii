@@ -16179,6 +16179,7 @@ Maxwells ekvationer eller ett urval av dessa, enklare att l{\"o}sa.
 Vi kommer i denna f{\"o}rel{\"a}sning att n{\"a}mna tv{\aa} vanliga exempel
 p{\aa} gauge-transformationer, definierade av det s{\aa} kallade {\it Lorenz-
 eller Coulomb-villkoret}.
+\vfill\eject
 
 \section{Retarderade potentialer och kopplingen till elektromagnetiska f{\"a}lt}
 \sidx{Retarderad potential}[Tidsf{\"o}rdr{\"o}jd potential]
@@ -16300,11 +16301,13 @@ $$
 $$
 vilket vi erinrar oss {\"a}r en direkt f{\"o}ljd fr{\aa}n formen p{\aa} det
 elektriska f{\"a}ltet fr{\aa}n den generaliserade formen av Gauss lag f{\"o}r
-statisk laddning, samt formen p{\aa} magnetf{\"a}ltet enligt \idx{Amp{\`e}res lag}
-(vilken i sin tur {\"a}r h{\"a}rledd fr{\aa}n \idx{Biot--Savarts lag}).
-Vi kan med t{\"a}mligen stor sannolikhet konstatera att potentialerna, liksom den
-elektromagnetiska v{\aa}g de beskriver, f{\"a}rdas med ljusets hastighet $c=c_0$
-\sidx{Ljushastighet}[I dielektrikum, $c$] \sidx{Ljushastighet}[I vakuum, $c_0$]
+statisk laddning, samt formen p{\aa} magnetf{\"a}ltet enligt \idx{Amp{\`e}res
+lag} (vilken i sin tur {\"a}r h{\"a}rledd fr{\aa}n \idx{Biot--Savarts lag}).
+Vi kan med t{\"a}mligen stor sannolikhet konstatera att potentialerna, liksom
+den elektromagnetiska v{\aa}g de beskriver, f{\"a}rdas med ljusets hastighet
+$c=c_0$
+\sidx{Ljushastighet}[I dielektrikum, $c$]
+\sidx{Ljushastighet}[I vakuum, $c_0$]
 (eller $c=c_0/n$, skalat med brytningsindex $n$ \sidx{Brytningsindex $n$} om vi
 betraktar icke-vakuum), och det {\"a}r rimligt att anta att varje delbidrag i
 integralformerna ovan d{\"a}rmed kommer att detekteras en viss tid
@@ -16318,18 +16321,24 @@ $|{\bf x}-{\bf x}'|/c$ som potentialerna vid k{\"a}llpunkterna ${\bf x}'$ tar
 p{\aa} sig f{\"o}r att n{\aa} fram till en observat{\"o}r vid punkten ${\bf x}$
 skulle ges som
 $$
-  \phi({\bf x},t)={{1}\over{4\pi\varepsilon_0}}\iiint_{{\Bbb R}^3}
+  \phi({\bf x},t)\eqq{{1}\over{4\pi\varepsilon_0}}\iiint_{{\Bbb R}^3}
     {{\rho({\bf x}',t')}\over{|{\bf x}-{\bf x}'|}}\,dV',\qquad
-  {\bf A}({\bf x},t)={{\mu_0}\over{4\pi}}\iiint_{{\Bbb R}^3}
+  {\bf A}({\bf x},t)\eqq{{\mu_0}\over{4\pi}}\iiint_{{\Bbb R}^3}
     {{{\bf J}({\bf x}',t')}\over{|{\bf x}-{\bf x}'|}}\,dV',
 $$
-d{\"a}r
+d{\"a}r vi som en lika naturlig {\it gissning} har ansatsen med
 $$
   t' = t - |{\bf x}-{\bf x}'|/c
 $$
-{\"a}r den {\it retarderade tiden}, eller {\it f{\"o}rdr{\"o}jda tiden}, som
+som den {\it retarderade tiden}, eller {\it f{\"o}rdr{\"o}jda tiden}, som
 beror av avst{\aa}ndet $|{\bf x}-{\bf x}'|$ mellan k{\"a}llpunkt ${\bf x}'$ och
-observationspunkt ${\bf x}$.\sidx{Retarderad tid}[Tidsf{\"o}rdr{\"o}jning]
+observationspunkt ${\bf x}$. \sidx{Retarderad tid}[Tidsf{\"o}rdr{\"o}jning]
+Vi kan h{\"a}r se den retarderade tiden som ``det som h{\"a}nde tidigare i
+tiden p{\aa} avst{\aa}ndet $|{\bf x}-{\bf x}'|$ och som efter att ha f{\"a}rdats
+med hastigheten $c$ till observationspunkten ${\bf x}$ nu m{\"a}rks vid tiden
+$t$'', bara s{\aa} att vi f{\aa}r en bild av vad vi h{\"a}r talar om n{\"a}r
+vi i integralformen f{\"o}r potentialerna b{\"o}rjar samla ihop alla
+infinitesimala bidrag till $\phi({\bf x},t)$ och ${\bf A}({\bf x},t)$.
 
 Detta argument {\"a}r dock {\"a}n s{\aa} l{\"a}nge av t{\"a}mligen handviftande
 karakt{\"a}r, och vi har i strikt mening inte {\"a}nnu formulerat hur de
@@ -16365,23 +16374,34 @@ fr{\aa}n Gauss lag $\nabla\cdot{\bf D}({\bf x},t)=\rho({\bf x},t)$ f{\"o}r den
 elektriska fl{\"o}dest{\"a}theten att\sidx{Gauss lag}[F{\"o}r elektrisk
 fl{\"o}dest{\"a}thet ${\bf D}$]
 $$
+  \eqalign{
   \nabla\cdot{\bf D}({\bf x},t)
-    =-\varepsilon_0\varepsilon_{\rm r}\nabla\cdot
+    &=\varepsilon_0\varepsilon_{\rm r}\nabla\cdot{\bf E}({\bf x},t)\cr
+    &=\varepsilon_0\varepsilon_{\rm r}\nabla\cdot
       \underbrace{
         \bigg(
-          \nabla\phi({\bf x},t)+{{\partial{\bf A}({\bf x},t)}\over{\partial t}}
+          -\nabla\phi({\bf x},t)-{{\partial{\bf A}({\bf x},t)}\over{\partial t}}
         \bigg)
-      }_{\equiv-{\bf E}({\bf x},t)}
-    =\rho({\bf x},t)
-  \quad\Leftrightarrow\quad
-    \nabla^2\phi({\bf x},t)
+      }_{\equiv{\bf E}({\bf x},t)}\cr
+    &=-\varepsilon_0\varepsilon_{\rm r}
+        \bigg(
+          \nabla^2\phi({\bf x},t)+{{\partial}\over{\partial t}}
+              \nabla\cdot{\bf A}({\bf x},t)
+        \bigg)\cr
+    &=\rho({\bf x},t),
+  }
+$$
+det vill s{\"a}ga, om vi isolerar det sista ledet, att
+$$
+  \nabla^2\phi({\bf x},t)
       +{{\partial}\over{\partial t}}\nabla\cdot{\bf A}({\bf x},t)
-    =-{{\rho({\bf x},t)}\over{\varepsilon_0\varepsilon_{\rm r}}}
+      =-{{\rho({\bf x},t)}\over{\varepsilon_0\varepsilon_{\rm r}}},
 $$
 vilket vi {\aa}tminstone fr{\aa}n f{\"o}rekomsten av ``$\nabla^2$'' kan
 b{\"o}rja gissa oss till kommer att handla om en v{\aa}gekvation.
 Det som saknas h{\"a}r {\"a}r hur vi skall tolka tidsderivatan av
-$\nabla\cdot{\bf A}({\bf x},t)$.
+$\nabla\cdot{\bf A}({\bf x},t)$, det vill s{\"a}ga hur divergensen f{\"o}r
+vektorpotentialen utvecklas i tiden.
 
 Fr{\aa}n \idx{Amp{\`e}res lag} i dess grundform (notera att detta {\"a}r punkten
 d{\aa} vi i princip f{\"o}r in kopplingen med magnetiska egenskaper i problemet
@@ -16442,8 +16462,34 @@ $$
     \nabla\cdot{\bf A}({\bf x},t)+
     {{1}\over{c^2}}{{\partial\phi({\bf x},t)}\over{\partial t}}
   \bigg)}_{\hbox{Fr{\aa}ga: ``Hur bli av med denna?''}}
-    =-\mu_0{\bf J}_{\rm f}({\bf x},t)
+    =-\mu_0{\bf J}_{\rm f}({\bf x},t).
 $$
+I denna form identifierar vi direkt det f{\"o}rsta uttrycket i v{\"a}nsterledet,
+$$
+  \bigg(
+    \nabla^2-{{1}\over{c^2}}
+      {{\partial^2}\over{\partial t^2}}
+  \bigg)
+  {\bf A}({\bf x},t)
+$$
+som en basen f{\"o}r en klassisk v{\aa}gekvation f{\"o}r vektorpotentialen
+${\bf A}({\bf x},t)$, medan h{\"o}gerledet agerar k{\"a}lla (eller drivande
+``motor'', om vi s{\aa} vill) f{\"o}r v{\aa}gekvationen. I fr{\aa}nvaro av fria
+str{\"o}mmar ${\bf J}_{\rm f}={\bf 0}$, s{\aa} antar denna v{\aa}gekvation
+dessutom en homogen form f{\"o}r fri v{\aa}gutbredning, precis analogt med
+fallet f{\"o}r de v{\aa}gekvationer f{\"o}r ${\bf E}$- och ${\bf B}$-f{\"a}lten
+som vi behandlade i F{\"o}rel{\"a}sningarna~9 och~10.
+
+Den stora fr{\aa}gan h{\"a}r {\"a}r hur vi skall tolka den kvarvarande termen
+$$
+  \nabla\bigg(
+    \nabla\cdot{\bf A}({\bf x},t)+
+    {{1}\over{c^2}}{{\partial\phi({\bf x},t)}\over{\partial t}}
+  \bigg)
+$$
+eller, {\"a}nnu hellre, {\it om vi p{\aa} n{\aa}got s{\"a}tt kan g{\"o}ra oss
+kvitt denna term}, s{\aa} att vi f{\aa}r en partiell differentialekvation som
+vi kan hantera med de verktyg som vi utvecklat under kursens g{\aa}ng.
 \vfill\eject
 
 \subsection{Den generella formen av v{\aa}gekvationen f{\"o}r skal{\"a}ra
@@ -16980,36 +17026,32 @@ och Coulomb-villkoren.
 \bigskip
 
 \halign{%
-  \vtop{\hsize=50pt\parindent=0pt\raggedright
-    #\strut\par}
-  &
-  \vtop{\hsize=120pt\parindent=0pt\raggedright
-    #\strut\par}
-  &
-  \vtop{\hsize=120pt\parindent=0pt\raggedright
-    #\strut\par}
-  &
-  \vtop{\hsize=120pt\parindent=0pt\raggedright
-    #\strut\par}
+  \vtop{\hsize=50pt\parindent=0pt\raggedright#\strut\par}
+    & \vtop{\hsize=120pt\parindent=0pt\raggedright#\strut\par}
+    & \vtop{\hsize=120pt\parindent=0pt\raggedright#\strut\par}
+    & \vtop{\hsize=120pt\parindent=0pt\raggedright#\strut\par}
   \cr
-  {\bf Gauge} & {\bf F{\"o}rdelar} & {\bf Nackdelar} & {\bf Anv{\"a}ndningsonmr{\aa}den}\cr
+  {\bf Gauge}
+    & {\bf F{\"o}rdelar}
+    & {\bf Nackdelar}
+    & {\bf Anv{\"a}ndningsonmr{\aa}den}\cr
   Lorenz
-  & Relativistiskt kovariant. Frikopplade v{\aa}gekvationer.
-    Retarderade potentialer erh{\aa}lls direkt.
-  & Kan vara mindre intuitiv i elektrostatiska och kvasistatiska problem.
-    Kr{\"a}ver hantering av v{\aa}gekvationer {\"a}ven f{\"o}r
-    skal{\"a}rpotentialen.
-  & Elektromagnetisk v{\aa}gut\-bred\-ning, antennteori, str{\aa}lningsproblem,
-    relativistisk elektrodynamik.
+    & Relativistiskt kovariant. Frikopplade v{\aa}gekvationer.
+      Retarderade potentialer erh{\aa}lls direkt.
+    & Kan vara mindre intuitiv i elektrostatiska och kvasistatiska problem.
+      Kr{\"a}ver hantering av v{\aa}gekvationer {\"a}ven f{\"o}r
+      skal{\"a}rpotentialen.
+    & Elektromagnetisk v{\aa}gut\-bred\-ning, antennteori,
+      str{\aa}lningsproblem, relativistisk elektrodynamik.
   \cr
   Coulomb
-  & Enkel Poisson-ekvation f{\"o}r skal{\"a}rpotentialen. Divergensfri
-    vektorpotential. Naturlig uppdelning i longitudinella och transversella
-    f{\"a}lt.
-  & Inte manifest relativistiskt kovariant. {\"O}gonblicklig (momentan)
-    skal{\"a}rpotential kan verka fysikaliskt miss\-visande.
-  & Elektrostatik, kvantmeka\-nik, kvantelektrodynamik, kvasistatiska
-    problem och str{\"o}mf{\"o}rdelningar.
+    & Enkel Poisson-ekvation f{\"o}r skal{\"a}rpotentialen. Divergensfri
+      vektorpotential. Naturlig uppdelning i longitudinella och transversella
+      f{\"a}lt.
+    & Inte manifest relativistiskt kovariant. {\"O}gonblicklig (momentan)
+      skal{\"a}rpotential kan verka fysikaliskt miss\-visande.
+    & Elektrostatik, kvantmeka\-nik, kvantelektrodynamik, kvasistatiska
+      problem och str{\"o}mf{\"o}rdelningar.
   \cr
 }
 \vfill\eject
