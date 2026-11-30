@@ -1,7 +1,7 @@
 %
 % File: teach/elmagii/lect-11/lecture-11.tex [plain TeX code]
 % Github: https://github.com/elmagii/lect-11/
-% Last change: November 3, 2026
+% Last change: November 30, 2026
 %
 % Lecture No 11 in the course ``Elektromagnetism II, 1TE626 (2023)'',
 % held December 1, 2026, at Uppsala University, Sweden.
@@ -313,6 +313,32 @@ laddningars {\it dynamik} (r{\"o}relse), har vi ist{\"a}llet vektorpotentialen
 ${\bf A}$, fr{\aa}n vilken vi ist{\"a}llet f{\aa}r den magnetiska
 fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
 \vfill\eject
+
+\section{Kopplingen till {\"a}mnet f{\"o}r dagens f{\"o}rel{\"a}sning}
+Med h{\"a}nvisning till resonemanget ovan kring en rent mekanisk potential,
+s{\aa} vet vi att den potentiella energins referensniv{\aa} {\"a}r godtycklig
+och att det inte existerar n{\aa}got s{\aa}dant som en ``absolut potential''.
+Om vi adderar en konstant till potentialen, eller f{\"o}r den delen den
+{\it mekaniska potentiella energin}, s{\aa} f{\"o}r{\"a}ndras inte kraften,
+eftersom det {\"a}r {\it potentialens gradient som best{\"a}mmer kraften}.
+
+Inom elektrodynamiken finns en liknande men betydligt mer omfattande frihet,
+d{\"a} de elektromagnetiska potentialerna inte heller {\"a}r entydigt
+best{\"a}mda av de fysikaliska f{\"a}lten.\numberedfootnote{Notera dock
+  att det omv{\"a}nda naturligtvis alltid g{\"a}ller, d{\"a}r ett elektriskt
+  eller magnetiskt f{\"a}lt {\it alltid} {\"a}r entydigt best{\"a}mt av de
+  underliggande potentialerna.}
+Vi kan f{\"o}r{\"a}ndra b{\aa}de den skal{\"a}ra potentialen och
+vektorpotentialen genom en s{\aa} kallad gauge-transformation, vilket {\"a}r
+{\"a}mnet f{\"o}r dagens f{\"o}rel{\"a}sning, utan att vi f{\"o}r{\"a}ndrar
+de elektriska eller magnetiska f{\"a}lten.
+
+Denna frihet kan vi utnyttja f{\"o}r att v{\"a}lja en matematisk beskrivning
+som g{\"o}r den elektromagnetiska v{\aa}gekvationen, eller f{\"o}r den delen
+Maxwells ekvationer eller ett urval av dessa, enklare att l{\"o}sa.
+Vi kommer i denna f{\"o}rel{\"a}sning att n{\"a}mna tv{\aa} vanliga exempel
+p{\aa} gauge-transformationer, definierade av det s{\aa} kallade {\it Lorenz-
+eller Coulomb-villkoret}.
 
 \section{Retarderade potentialer och kopplingen till elektromagnetiska f{\"a}lt}
 \sidx{Retarderad potential}[Tidsf{\"o}rdr{\"o}jd potential]
@@ -1004,6 +1030,148 @@ Om inga speciella omst{\"a}ndigheter r{\aa}der, {\"a}r en generell
 rekommendation att anv{\"a}nda Lorenz gauge n{\"a}rhelst det {\"a}r
 m{\"o}jligt, d{\aa} detta inte kan ge upphov till eventuella misstolkningar
 av de retarderade potentialerna som bist{\aa}r med l{\"o}sningarna.
+\vfill\eject
+
+\section{Sammanfattning av egenskaper hos Lorenz- och Coulomb-villkoren}
+\sidx{Lorenz-villkoret}
+\sidx{Lorenz-villkoret}[Gauge-transformation]
+\sidx{Lorentz, Hendrik Antoon (1853--1928)}
+\sidx{Lorenz, Ludvig (1829--1891)}
+\sidx{Lorenz-villkoret}[V{\aa}gekvationer f{\"o}r potentialer]
+\sidx{Lorenz-villkoret}[Retarderade potentialer]
+\sidx{de Coulomb, Charles-Augustin (1736--1806)}
+\sidx{Coulomb-villkoret}[Gauge-transformation]
+\sidx{Coulomb-villkoret}[V{\aa}gekvationer f{\"o}r potentialer]
+\sidx{Coulomb-villkoret}[{\"O}gonblicklig skal{\"a}r potential]
+Vi passar p{\aa} att sammanfatta en j{\"a}mf{\"o}relse mellan Lorenz- och Coulomb-villkoren
+i Tabell~1.
+\bigskip
+\noindent
+{\bf Tabell 1}. Sammanfattning av egenskaper hos Lorenz-\numberedfootnote{%
+  Lorenz-villkoret {\"a}r uppkallat efter den danske fysikern {\it Ludvig
+  Lorenz} (1829--1891), inte Hendrik Antoon Lorentz (1853--1928).}
+och Coulomb-villkoren.
+\smallskip
+{
+\newdimen\hcellpad
+\newdimen\vcellpad
+\hcellpad=4pt
+\vcellpad=4pt
+\offinterlineskip
+\halign{%
+  \vrule
+  \hbox to 88pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 80pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule&
+  \hbox to 164pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 156pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule&
+  \hbox to 164pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 156pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule\cr
+  \noalign{\hrule}
+  {\bf Egenskap}
+    & {\bf Lorenz-villkoret}
+    & {\bf Coulomb-villkoret} \cr
+  \noalign{\hrule}
+  Gauge-funktion $\psi$
+    &
+    $
+      \eqalign{
+        \nabla^2&\psi({\bf x},t)
+          -{{1}\over{c^2}}{{\partial^2\psi({\bf x},t)}\over{\partial t^2}}\cr
+          &=-\nabla\cdot{\bf A}({\bf x},t)
+              -{{1}\over{c^2}}{{\partial\phi({\bf x},t)}\over{\partial t}}
+      }
+    $
+    &
+    $
+      \eqalign{
+        \nabla^2\psi({\bf x},t)
+          -{{1}\over{c^2}}&{{\partial^2\psi({\bf x},t)}\over{\partial t^2}}\cr
+          &=-{{1}\over{c^2}}{{\partial\phi({\bf x},t)}\over{\partial t}}\cr
+      }
+    $\cr
+  \noalign{\hrule}
+  Gauge-villkor
+    &
+    $\displaystyle
+      \nabla\cdot{\bf A}'({\bf x},t)+
+        {{1}\over{c^2}}{{\partial\phi'({\bf x},t)}\over{\partial t}} = 0.
+    $
+    &
+    $\displaystyle
+      \nabla\cdot{\bf A}'({\bf x},t)=0.
+    $\cr
+  \noalign{\hrule}
+  Typ av villkor
+    & Rumtidssymmetriskt
+    & Rent rumsligt\cr
+  \noalign{\hrule}
+  Skal{\"a}rpotential
+    & V{\aa}gekvation
+    & Poissons ekvation\cr
+  \noalign{\hrule}
+    Vektorpotential
+    & V{\aa}gekvation
+    & Kopplad ekvation\cr
+  \noalign{\hrule}
+  Fashastighet
+    & Explicit $c$ f{\"o}r b{\aa}da potentialerna
+    & Inte explicit f{\"o}r $\phi$\cr
+  \noalign{\hrule}
+  \vbox{\hbox{Relativistisk}\vskip2pt\hbox{kovarians}}
+    & Ja
+    & Nej\cr
+  \noalign{\hrule}
+  \vbox{\hbox{Retarderade}\vskip2pt\hbox{potentialer}}
+    & Naturligt framst{\"a}llda
+    & Mer komplicerad formulering\cr
+  \noalign{\hrule}
+  \vbox{\hbox{Residual}\vskip2pt\hbox{gaugefrihet}}
+    & Homogen v{\aa}gekvation f{\"o}r $\chi$
+    & Laplaces ekvation f{\"o}r $\chi$\cr
+  \noalign{\hrule}
+}
+}
+\bigskip
+
+\halign{%
+  \vtop{\hsize=50pt\parindent=0pt\raggedright
+    #\strut\par}
+  &
+  \vtop{\hsize=120pt\parindent=0pt\raggedright
+    #\strut\par}
+  &
+  \vtop{\hsize=120pt\parindent=0pt\raggedright
+    #\strut\par}
+  &
+  \vtop{\hsize=120pt\parindent=0pt\raggedright
+    #\strut\par}
+  \cr
+  {\bf Gauge} & {\bf F{\"o}rdelar} & {\bf Nackdelar} & {\bf Anv{\"a}ndningsonmr{\aa}den}\cr
+  Lorenz
+  & Relativistiskt kovariant. Frikopplade v{\aa}gekvationer.
+    Retarderade potentialer erh{\aa}lls direkt.
+  & Kan vara mindre intuitiv i elektrostatiska och kvasistatiska problem.
+    Kr{\"a}ver hantering av v{\aa}gekvationer {\"a}ven f{\"o}r
+    skal{\"a}rpotentialen.
+  & Elektromagnetisk v{\aa}gut\-bred\-ning, antennteori, str{\aa}lningsproblem,
+    relativistisk elektrodynamik.
+  \cr
+  Coulomb
+  & Enkel Poisson-ekvation f{\"o}r skal{\"a}rpotentialen. Divergensfri
+    vektorpotential. Naturlig uppdelning i longitudinella och transversella
+    f{\"a}lt.
+  & Inte manifest relativistiskt kovariant. Ögonblicklig (momentan)
+    skal{\"a}rpotential kan verka fysikaliskt miss\-visande.
+  & Elektrostatik, kvantmeka\-nik, kvantelektrodynamik, kvasistatiska
+    problem och str{\"o}mf{\"o}rdelningar.
+  \cr
+}
 \vfill\eject
 
 \section{Retarderade potentialer p{\aa} integralform}
