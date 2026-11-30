@@ -35,34 +35,38 @@ och vektorpotentialen, och exemplifieras slutligen för en tunn dipolantenn.
 
 2. Recap på vad skalära potentialen och vektorpotentialen är bra för
 
-3. Retarderade potentialer och kopplingen till elektromagnetiska fält
+3. Kopplingen till ämnet för dagens föreläsning
 
-4. Vågekvationen för retarderade potentialer
+4. Retarderade potentialer och kopplingen till elektromagnetiska fält
 
-    4.1. Plan för hur vi angriper problemet med tidsfördröjning hos potentialer
+5. Vågekvationen för retarderade potentialer
 
-    4.2. Den generella formen av vågekvationen för vektorpotentialen
+    5.1. Plan för hur vi angriper problemet med tidsfördröjning hos potentialer
 
-    4.3. Den generella formen av vågekvationen för skalära potentialen
+    5.2. Den generella formen av vågekvationen för vektorpotentialen
 
-    4.4. Gauge-transformen
+    5.3. Den generella formen av vågekvationen för skalära potentialen
 
-    4.5. Lorenz-villkoret ("Lorenz gauge")
+    5.4. Gauge-transformen
 
-    4.6. Några observationer
+    5.5. Lorenz-villkoret ("Lorenz gauge")
 
-5. [Överkurs] Gauge-transformen: Lorenz och Coulomb gauge
+    5.6. Några observationer
 
-    5.1. Lorenz gauge
+6. [Överkurs] Gauge-transformen: Lorenz och Coulomb gauge
 
-    5.2. Coulomb gauge
+    6.1. Lorenz gauge
 
-6. Retarderade potentialer på integralform
+    6.2. Coulomb gauge
 
-7. Exempel: Halvvågsantenn och emitterade elektromagnetiska fält
+7. Sammanfattning av egenskaper hos Lorenz- och Coulomb-villkoren
 
-8. Sammanfattning av Föreläsning 11 - Retarderade potentialer som lösningar
-   till Maxwells ekvationer
+8. Retarderade potentialer på integralform
+
+9. Exempel: Halvvågsantenn och emitterade elektromagnetiska fält
+
+10. Sammanfattning av Föreläsning 11 - Retarderade potentialer som lösningar
+    till Maxwells ekvationer
 
 ## Compiling the TeX code and figures
 
