@@ -315,13 +315,10 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
 \vfill\eject
 
 \section{Sammanfattning av potentialer och analogier}
-\bigskip
 \noindent
-{\bf Tabell 1}. Sammanfattning av egenskaper hos Lorenz-\numberedfootnote{%
-  Lorenz-villkoret {\"a}r uppkallat efter den danske fysikern {\it Ludvig
-  Lorenz} (1829--1891), inte Hendrik Antoon Lorentz (1853--1928).}
-och Coulomb-villkoren.
-\smallskip
+%{\bf Tabell 1}. Analogier mellan gravitation, elektrostatik, magnetostatik
+%och elektrodynamik.
+%\smallskip
 
 %
 % Macros specific for the rotation of a table into landscape view. The \rotl
@@ -361,34 +358,59 @@ och Coulomb-villkoren.
     \hss}%
   \rotfinish}
 
-\setbox\tablebox=\vbox{%
-  {
-    \newdimen\hcellpad
-    \newdimen\vcellpad
-    \hcellpad=4pt
-    \vcellpad=4pt
-    \offinterlineskip
 
-    \halign{%
+
+\def\cellstrut{\vrule height 12pt depth 4pt width 0pt}
+
+
+
+
+\setbox\tablebox=\vbox{%
+{
+  \newdimen\hcellpad
+  \newdimen\vcellpad
+  \hcellpad=4pt
+  \vcellpad=4pt
+  \offinterlineskip
+
+\def\cellbox#1#2#3{%
+  \hbox to #1{%
+    \hskip\hcellpad
+    \vbox{%
+      \vskip\vcellpad
+      \hbox to #2{\hss#3\hss}%
+      \vskip\vcellpad
+    }%
+    \hskip\hcellpad
+  }%
+}
+
+  \halign{%
   \vrule
+%%%  \cellbox{70pt}{62pt}{#}\hfil&
   \hbox to 70pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 62pt{\hss#\hss}\vskip\vcellpad}%
+%    \vbox{\vskip\vcellpad\hbox to 62pt{\hss#\hss}\vskip\vcellpad}%
+    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule&
   \hbox to 118pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
+%    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
+    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule&
   \hbox to 118pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
+%    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
+    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule&
   \hbox to 128pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 120pt{\hss#\hss}\vskip\vcellpad}%
+%    \vbox{\vskip\vcellpad\hbox to 120pt{\hss#\hss}\vskip\vcellpad}%
+    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule&
-  \hbox to 118pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 198pt{\hskip\hcellpad
+%    \vbox{\vskip\vcellpad\hbox to 190pt{\hss#\hss}\vskip\vcellpad}%
+    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule\cr
   \noalign{\hrule}
@@ -455,10 +477,13 @@ och Coulomb-villkoren.
       \iiint{\bf E}\cdot{\bf D}\,dV'$
     & $\displaystyle U_{\rm m}=-{{1}\over{2\mu_0}}
       \iiint{\bf B}\cdot{\bf H}\,dV'$
-    & $\displaystyle U_{\rm em}=U_{\rm e}+U_{\rm m}$ \cr
+    & $\displaystyle U_{\rm m}=-\iiint\bigg(
+          {{\varepsilon_0}\over{2}}{\bf E}\cdot{\bf D}
+             +{{1}\over{2\mu_0}}{\bf B}\cdot{\bf H}\bigg)\,dV'$ \cr
+%    & $\displaystyle U_{\rm em}=U_{\rm e}+U_{\rm m}$ \cr
   \noalign{\hrule}
-    }
   }
+}
 }
 \centerline{\rotl\tablebox} % The rotated table
 \vfill\eject
