@@ -236,22 +236,22 @@
 \tocsectionentry {Elektrodynamiska f{\"a}lt och retarderade potentialer}{11.1}{195}
 \tocsectionentry {Recap p{\aa } vad skal{\"a}ra potentialen och vektorpotentialen {\"a}r bra f{\"o}r}{11.2}{196}
 \tocsectionentry {Sammanfattning av potentialer och analogier}{11.3}{197}
-\tocsectionentry {Kopplingen till {\"a}mnet f{\"o}r dagens f{\"o}rel{\"a}sning}{11.4}{198}
-\tocsectionentry {Retarderade potentialer och kopplingen till elektromagnetiska f{\"a}lt}{11.5}{199}
-\tocsectionentry {V{\aa }gekvationen f{\"o}r retarderade potentialer}{11.6}{200}
-\tocsubsectionentry {Plan f{\"o}r hur vi angriper problemet med tidsf{\"o}rdr{\"o}jning hos potentialer}{11.6.1}{200}
-\tocsubsectionentry {Den generella formen av v{\aa }gekvationen f{\"o}r vektorpotentialen}{11.6.2}{201}
-\tocsubsectionentry {Den generella formen av v{\aa }gekvationen f{\"o}r skal{\"a}ra potentialen}{11.6.3}{203}
-\tocsubsectionentry {Gauge-transformen}{11.6.4}{203}
-\tocsubsectionentry {Lorenz-villkoret (``Lorenz gauge'')}{11.6.5}{205}
-\tocsubsectionentry {Tre viktiga observationer}{11.6.6}{205}
-\tocsectionentry {[{\"O}verkurs] Gauge-transformen: Lorenz och Coulomb gauge}{11.7}{206}
-\tocsubsectionentry {Lorenz gauge}{11.7.1}{206}
-\tocsubsectionentry {Coulomb gauge}{11.7.2}{206}
-\tocsectionentry {Sammanfattning av egenskaper hos Lorenz- och Coulomb-villkoren}{11.8}{208}
-\tocsectionentry {Retarderade potentialer p{\aa } integralform}{11.9}{209}
-\tocsectionentry {Exempel: Halvv{\aa }gsantenn och emitterade elektromagnetiska f{\"a}lt}{11.10}{211}
-\tocsectionentry {Sammanfattning av F{\"o}rel{\"a}sning~11 -- Retarderade potentialer}{11.11}{215}
+\tocsectionentry {Kopplingen till {\"a}mnet f{\"o}r dagens f{\"o}rel{\"a}sning}{11.4}{199}
+\tocsectionentry {Retarderade potentialer och kopplingen till elektromagnetiska f{\"a}lt}{11.5}{200}
+\tocsectionentry {V{\aa }gekvationen f{\"o}r retarderade potentialer}{11.6}{201}
+\tocsubsectionentry {Plan f{\"o}r hur vi angriper problemet med tidsf{\"o}rdr{\"o}jning hos potentialer}{11.6.1}{201}
+\tocsubsectionentry {Den generella formen av v{\aa }gekvationen f{\"o}r vektorpotentialen}{11.6.2}{202}
+\tocsubsectionentry {Den generella formen av v{\aa }gekvationen f{\"o}r skal{\"a}ra potentialen}{11.6.3}{204}
+\tocsubsectionentry {Gauge-transformen}{11.6.4}{204}
+\tocsubsectionentry {Lorenz-villkoret (``Lorenz gauge'')}{11.6.5}{206}
+\tocsubsectionentry {Tre viktiga observationer}{11.6.6}{206}
+\tocsectionentry {[{\"O}verkurs] Gauge-transformen: Lorenz och Coulomb gauge}{11.7}{207}
+\tocsubsectionentry {Lorenz gauge}{11.7.1}{207}
+\tocsubsectionentry {Coulomb gauge}{11.7.2}{207}
+\tocsectionentry {Sammanfattning av egenskaper hos Lorenz- och Coulomb-villkoren}{11.8}{209}
+\tocsectionentry {Retarderade potentialer p{\aa } integralform}{11.9}{210}
+\tocsectionentry {Exempel: Halvv{\aa }gsantenn och emitterade elektromagnetiska f{\"a}lt}{11.10}{212}
+\tocsectionentry {Sammanfattning av F{\"o}rel{\"a}sning~11 -- Retarderade potentialer}{11.11}{216}
 \tocchapterentry {F{\"o}rel{\"a}sning 12 -- {Grundl{\"a}ggande antennteori}}{12}{217}
 \tocsectionentry {Retarderade potentialer f{\"o}r antenner}{12.1}{219}
 \tocsectionentry {Val av potentialer}{12.2}{220}

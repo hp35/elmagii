@@ -5,10 +5,12 @@
 \indexentry{Elektrodynamik!V{\"a}rldskarta}{xi}
 \indexentry{Elektromagnetism!V{\"a}rldskarta}{xi}
 \indexentry{Elektromagnetisk v{\aa }gutbredning!V{\"a}rldskarta}{xi}
+\indexentry{Formelsamling!F{\"o}r elektromagnetism}{xiii}
 \indexentry{Beteckningar och SI-enheter}{xiii}
 \indexentry{Naturkonstanter}{xiii}
 \indexentry{Konstitutiva relationer}{xiii}
 \indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{xiii}
+\indexentry{Divergens $\nabla \cdot $!Av polarisationsdensitet ${\bf P}$}{xiii}
 \indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{xiii}
 \indexentry{Magnetisering ${\bf M}$}{xiii}
 \indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{xiii}
@@ -19,9 +21,10 @@
 \indexentry{Coulombs generaliserade lag!Coulombintegralen}{xiv}
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{xiv}
 \indexentry{Skal{\"a}r potential $\phi $!Existens f{\"o}r}{xiv}
+\indexentry{Rotation $\nabla \times $}{xiv}
 \indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{xiv}
 \indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{xiv}
-\indexentry{Poissons ekvation!F{\"or} skal{\"a}r potential $\phi $}{xiv}
+\indexentry{Poissons ekvation!F{\"o}r skal{\"a}r potential $\phi $}{xiv}
 \indexentry{Skal{\"a}r potential $\phi $!Explicit l{\"o}sning till Poissons ekvation}{xiv}
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{xiv}
 \indexentry{Skal{\"a}r potential $\phi $!Fr{\aa }n punktladdning $q'$}{xiv}
@@ -35,21 +38,32 @@
 \indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!I medium med konduktivitet $\sigma $}{xiv}
 \indexentry{Elektrisk konduktivitet $\sigma $}{xiv}
 \indexentry{Kontinuitetsekvationen}{xiv}
+\indexentry{Divergens $\nabla \cdot $!Av str{\"o}mt{\"a}thet ${\bf J}$}{xiv}
 \indexentry{Elektrostatik!Krav f{\"o}r statiska f{\"a}lt}{xiv}
 \indexentry{Magnetostatik!Krav f{\"o}r statiska f{\"a}lt}{xiv}
 \indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Divergens i statiska problem}{xiv}
+\indexentry{Divergens $\nabla \cdot $!Av str{\"o}mt{\"a}thet ${\bf J}$}{xiv}
 \indexentry{Biot--Savarts lag!F{\"o}r str{\"o}mslinga}{xiv}
 \indexentry{Biot--Savarts lag}{xiv}
 \indexentry{Vektorpotential ${\bf A}$!Magnetostatisk}{xiv}
-\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{xv}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$!Gauss lag}{xv}
-\indexentry{Magnetisk monopol}{xv}
-\indexentry{Amp\`eres lag!F{\"o}r statiska magnetiska f{\"a}lt}{xv}
+\indexentry{Rotation $\nabla \times $!Vektorpotential ${\bf B}=\nabla \times {\bf A}$}{xiv}
+\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{xiv}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$!Gauss lag}{xiv}
+\indexentry{Magnetisk monopol}{xiv}
+\indexentry{Divergens $\nabla \cdot $!Av magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{xiv}
+\indexentry{Amp{\`e}res lag!F{\"o}r statiska magnetiska f{\"a}lt}{xv}
 \indexentry{Elektrisk str{\"o}mt{\"a}thet ${\bf J}$!Bunden}{xv}
+\indexentry{Rotation $\nabla \times $}{xv}
 \indexentry{Ytstr{\"o}mt{\"a}thet ${\bf K}$!Bunden, ${\bf K}_{\rm b}={\bf M}\times {\bf e}_n$}{xv}
 \indexentry{Poissons ekvation}{xv}
 \indexentry{Poissons ekvation!F{\"o}r vektorpotentialen ${\bf A}$}{xv}
 \indexentry{Vektorpotential ${\bf A}$!Explicit l{\"o}sning till Poissons ekvation}{xv}
+\indexentry{Dielektrikum!Randvillkor}{xv}
+\indexentry{Randvillkor!F{\"o}r elektriska f{\"a}lt mellan olika media}{xv}
+\indexentry{Randvillkor!F{\"o}r elektrisk fl{\"o}dest{\"a}thet}{xv}
+\indexentry{Hoppvillkor|indexsee{Randvillkor}}{99999}
+\indexentry{Ytladdning $\sigma $}{xv}
+\indexentry{Ytladdning $\sigma $!Fria laddningar}{xv}
 \indexentry{Multipolutveckling!F{\"o}r skal{\"a}r potential $\phi $}{xv}
 \indexentry{Multipolutveckling!F{\"o}r vektorpotential ${\bf A}$}{xv}
 \indexentry{Multipolutveckling!Klassificering av moment}{xv}
@@ -77,15 +91,25 @@
 \indexentry{Lenz lag}{xvi}
 \indexentry{Faradays induktionslag!F{\"o}r spole}{xvi}
 \indexentry{Faradays lag!Differentialform}{xvi}
+\indexentry{Rotation $\nabla \times $}{xvi}
 \indexentry{Faradays lag!Integralform}{xvi}
 \indexentry{{\"O}msesidig induktans}{xvi}
 \indexentry{{\"O}msesidig induktans!Neumanns formel}{xvi}
 \indexentry{Maxwells ekvationer!Differentialform}{xvi}
+\indexentry{Gauss lag!Differentialform}{xvi}
+\indexentry{Faradays lag!Differentialform}{xvi}
+\indexentry{Amp{\`e}res lag!Differentialform}{xvi}
+\indexentry{Rotation $\nabla \times $!Av elektrisk f{\"a}ltstyrka ${\bf E}$}{xvi}
+\indexentry{Rotation $\nabla \times $!Av magnetisk f{\"a}ltstyrka ${\bf H}$}{xvi}
+\indexentry{Divergens $\nabla \cdot $!Av elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{xvi}
+\indexentry{Divergens $\nabla \cdot $!Av magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{xvi}
 \indexentry{Maxwells ekvationer!Integralform}{xvi}
 \indexentry{Elektromagnetiska v{\aa }gekvationer}{xvi}
 \indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Elektromagnetiska v{\aa }gekvationer}{xvi}
+\indexentry{Rotation $\nabla \times $}{xvi}
 \indexentry{Vektorpotential ${\bf A}$!Elektrodynamisk}{xvi}
 \indexentry{Skal{\"a}r potential $\phi $!Elektrodynamisk}{xvi}
+\indexentry{Rotation $\nabla \times $!Vektorpotential ${\bf B}=\nabla \times {\bf A}$}{xvi}
 \indexentry{Vektorpotential ${\bf A}$!V{\aa }gekvation}{xvi}
 \indexentry{Skal{\"a}r potential $\phi $!V{\aa }gekvation}{xvi}
 \indexentry{Gauge-transformation}{xvi}
@@ -98,14 +122,14 @@
 \indexentry{de Coulomb, Charles-Augustin (1736--1806)}{xvii}
 \indexentry{Coulomb-villkoret!Gauge-transformation}{xvii}
 \indexentry{Coulomb-villkoret!V{\aa }gekvationer f{\"o}r potentialer}{xvii}
-\indexentry{Coulomb-villkoret!Instantan skal{\"a}r potential}{xvii}
+\indexentry{Coulomb-villkoret!^^c3^^96gonblicklig skal{\"a}r potential}{xvii}
 \indexentry{Vektoridentiteter}{xviii}
 \indexentry{Vektoridentiteter!Notation}{xviii}
 \indexentry{Vektoridentiteter!Trippelprodukter}{xviii}
 \indexentry{Vektoridentiteter!Produktregler}{xviii}
 \indexentry{Vektoridentiteter!``Tricket''|indexsee{``Tricket''}}{99999}
 \indexentry{Tricket $\displaystyle \nabla {{1}\over {\char 124}{\bf x}-{\bf x}'{\char 124}} =-{{({\bf x}-{\bf x}')}\over {{\char 124}{\bf x}-{\bf x}'{\char 124}^3}}$}{xviii}
-\indexentry{Tricket II $\displaystyle \nabla {{1}\over {\char 124}{\bf x}-{\bf x}'{\char 124}} =-{{({\bf x}-{\bf x}')}\over {{\char 124}{\bf x}-{\bf x}'{\char 124}^3}}$}{xviii}
+\indexentry{Tricket II $\displaystyle \nabla \times {{({\bf x}-{\bf x}')} \over {{\char 124}{\bf x}-{\bf x}'{\char 124}^3}}=0$}{xviii}
 \indexentry{Vektoridentiteter!Andraderivator}{xviii}
 \indexentry{Gauss lag}{xviii}
 \indexentry{Vektoridentiteter!Divergensteoremet}{xviii}
@@ -126,19 +150,26 @@
 \indexentry{Diracs delta-distribution $\delta $!Selektionsegenskaper}{xviii}
 \indexentry{Diracs delta-distribution $\delta $!Normalisering}{xviii}
 \indexentry{Integraler!Skal{\"a}ra}{xix}
+\indexentry{Icke-element{\"a}ra funtioner}{xix}
 \indexentry{Serieutvecklingar}{xix}
 \indexentry{Serieutvecklingar!Endimensionella Maclaurin-utvecklingar}{xix}
 \indexentry{Serieutvecklingar!Tredimensionella Taylor-utveckling}{xix}
 \indexentry{Serieutvecklingar!Tredimensionell Maclaurin-utveckling}{xix}
 \indexentry{Koordinatsystem}{xx}
 \indexentry{Koordinatsystem!Kartesiska koordinater ($x,y,z$)}{xx}
+\indexentry{Divergens $\nabla \cdot $}{xx}
+\indexentry{Rotation $\nabla \times $}{xx}
 \indexentry{Koordinatsystem!Cylindriska koordinater ($r,\varphi ,z$)}{xx}
+\indexentry{Divergens $\nabla \cdot $}{xx}
+\indexentry{Rotation $\nabla \times $}{xx}
 \indexentry{Koordinatsystem!Sf{\"a}riska koordinater ($r,\varphi ,\theta $)}{xx}
+\indexentry{Divergens $\nabla \cdot $}{xx}
+\indexentry{Rotation $\nabla \times $}{xx}
 \indexentry{Klassisk elektromagnetism!Portr{\"a}ttgalleri}{xxi}
 \indexentry{Portr{\"a}ttgalleri!Klassisk elektromagnetism}{xxi}
 \indexentry{d'Alembert, Jean le Rond (1717--1783)}{xxii}
-\indexentry{Amp\`ere, Andr\'e-Marie (1775--1836)}{xxii}
-\indexentry{Amp\`eres lag!F{\"or}r statiska magnetiska f{\"a}lt}{xxii}
+\indexentry{Amp{\`e}re, Andr{\'e}-Marie (1775--1836)}{xxii}
+\indexentry{Amp{\`e}res lag!F{\"o}r statiska magnetiska f{\"a}lt}{xxii}
 \indexentry{Biot, Jean-Baptiste (1774--1862)}{xxii}
 \indexentry{Biot--Savarts lag}{xxii}
 \indexentry{de Broglie, Louis (1892--1987)}{xxii}
@@ -200,8 +231,8 @@
 \indexentry{Vektoranalys!Introduktion till}{3}
 \indexentry{Diracs delta-distribution $\delta ({\bf x})$}{3}
 \indexentry{Gradient}{3}
-\indexentry{Divergens!Definition}{3}
-\indexentry{Rotation!Definition}{3}
+\indexentry{Divergens $\nabla \cdot $!Definition}{3}
+\indexentry{Rotation $\nabla \times $!Definition}{3}
 \indexentry{Konservativt f{\"a}lt!Definition}{3}
 \indexentry{F{\"a}lt!Konservativt}{3}
 \indexentry{F{\"a}lt!Definition}{3}
@@ -277,7 +308,7 @@
 \indexentry{Coulombs kraftlag}{39}
 \indexentry{K{\"a}llpunkt ${\bf x}'$}{40}
 \indexentry{Punktladdning!System av punktladdningar}{40}
-\indexentry{Elektrisk f{\"a}ltstyrka}{40}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{40}
 \indexentry{Testladdning}{40}
 \indexentry{Superpositionsprincipen}{40}
 \indexentry{Coulombs kraftlag}{41}
@@ -399,7 +430,7 @@
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{65}
 \indexentry{Coulombs generaliserade lag!Coulombintegralen}{65}
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{65}
-\indexentry{Elektrisk f{\"a}ltstyrka}{65}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{65}
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{65}
 \indexentry{Poissons ekvation}{66}
 \indexentry{Laplaces ekvation}{66}
@@ -433,6 +464,7 @@
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{71}
 \indexentry{Perfekt ledare}{71}
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{71}
+\indexentry{Entydighetsteoremet!Som licens till din fantasi}{71}
 \indexentry{Spegelladdning}{72}
 \indexentry{Spegelladdning!Perfekt ledande plan}{72}
 \indexentry{Skal{\"a}r potential $\phi $!Elektrostatisk}{73}
@@ -459,7 +491,7 @@
 \indexentry{Spegelladdning!Cylindriska perfekt ledande gr{\"a}nsytor}{82}
 \indexentry{Spegelladdning!Sf{\"a}riska perfekt ledande gr{\"a}nsytor}{83}
 \indexentry{Jord}{83}
-\indexentry{Amp\`eres lag[F{\"or}r statiska magnetiska f{\"a}lt]}{85}
+\indexentry{Amp{\`e}res lag!F{\"o}r statiska magnetiska f{\"a}lt}{85}
 \indexentry{Elektrostatik}{87}
 \indexentry{Magnetostatik}{87}
 \indexentry{Elektron}{87}
@@ -472,7 +504,7 @@
 \indexentry{Elektrisk monopol}{87}
 \indexentry{{\OE }rsted, Hans Christian (1777--1851)}{87}
 \indexentry{Franska Akademien}{87}
-\indexentry{Amp\`ere, Andr\'e-Marie (1775--1836)}{87}
+\indexentry{Amp{\`e}re, Andr{\'e}-Marie (1775--1836)}{87}
 \indexentry{Empedocles (494--434~BC)}{87}
 \indexentry{Anaxagoras (500--428~BC)}{87}
 \indexentry{Aristoteles (384--322~BC)}{87}
@@ -487,16 +519,17 @@
 \indexentry{Heaviside, Oliver (1850--1925)}{88}
 \indexentry{Maxwells ekvationer}{88}
 \indexentry{Magnetisk kraft utf{\"o}r inget arbete}{89}
-\indexentry{Amp\`eres kraftlag}{89}
+\indexentry{Amp{\`e}res kraftlag}{89}
 \indexentry{Str{\"o}mslinga}{89}
 \indexentry{Str{\"o}m}{89}
-\indexentry{Amp\`ere, enhet f{\"o}r str{\"o}m}{89}
+\indexentry{Amp{\`e}re, enhet f{\"o}r str{\"o}m}{89}
 \indexentry{Coulomb, enhet f{\"o}r laddning}{89}
-\indexentry{Amp\`eres kraftlag}{90}
+\indexentry{Amp{\`e}res kraftlag}{90}
 \indexentry{Str{\"o}mt{\"a}thet ${\bf J}$}{90}
 \indexentry{Str{\"o}mslinga}{90}
 \indexentry{Str{\"o}mt{\"a}thet ${\bf J}$}{91}
 \indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{91}
+\indexentry{Kontinuitetsekvationen|indexsee{Lagen om att laddning inte kan f{\"o}rsvinna}}{99999}
 \indexentry{Elektrisk laddning}{91}
 \indexentry{Gauss lag}{91}
 \indexentry{Magnetostatik}{92}
@@ -516,14 +549,14 @@
 \indexentry{Magnetisk fl{\"o}dest{\"a}thet!Divergens f{\"o}r}{95}
 \indexentry{Magnetiska monopoler!Icke-existens av}{96}
 \indexentry{Magnetisk fl{\"o}dest{\"a}thet!Rotation f{\"o}r}{96}
-\indexentry{Amp\`eres lag!F{\"or}r statiska magnetiska f{\"a}lt}{99}
+\indexentry{Amp{\`e}res lag!F{\"o}r statiska magnetiska f{\"a}lt}{99}
 \indexentry{Stokes teorem}{99}
 \indexentry{Vektorpotential ${\bf A}$}{100}
-\indexentry{Vektorpotential ${\bf A}$!Amp\`eres lag}{100}
-\indexentry{Amp\`eres lag!Uttryckt i vektorpotentialen}{100}
+\indexentry{Vektorpotential ${\bf A}$!Amp{\`e}res lag}{100}
+\indexentry{Amp{\`e}res lag!Uttryckt i vektorpotentialen}{100}
 \indexentry{Vektorpotential ${\bf A}$!Explicit l{\"o}sning}{101}
 \indexentry{Vektorpotential ${\bf A}$!Tolkning}{102}
-\indexentry{Amp\`eres lag!F{\"or}r statiska magnetiska f{\"a}lt}{104}
+\indexentry{Amp{\`e}res lag!F{\"o}r statiska magnetiska f{\"a}lt}{104}
 \indexentry{Faraday, Michael (1791--1867)}{105}
 \indexentry{Neumanns formel!{\"O}msesidig induktans}{105}
 \indexentry{Faraday, Michael (1791--1867)}{107}
@@ -542,7 +575,7 @@
 \indexentry{Magnetf{\"a}lt}{108}
 \indexentry{Magnetiskt fl{\"o}de $\Phi _{\rm M}$}{108}
 \indexentry{F{\"a}ltlinjer!Magnetiska}{108}
-\indexentry{Elektrisk f{\"a}ltstyrka}{108}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{108}
 \indexentry{ChatGPT}{108}
 \indexentry{Grok}{108}
 \indexentry{Elektromotorisk ``kraft'' ${\cal E}$}{109}
@@ -603,29 +636,29 @@
 \indexentry{Str{\"o}mslinga!Sluten}{123}
 \indexentry{Neumanns formel!{\"O}msesidig induktans}{123}
 \indexentry{Dielektrikum}{127}
-\indexentry{Elektrisk f{\"a}ltstyrka}{127}
-\indexentry{Elektrisk dipol}{127}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{127}
+\indexentry{Elektrisk dipol ${\bf p}$}{127}
 \indexentry{Kvantmekanik!V{\aa }gfunktion}{127}
-\indexentry{Elektrisk dipol}{127}
-\indexentry{Elektrisk polarisationsdensitet}{127}
+\indexentry{Elektrisk dipol ${\bf p}$}{127}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{127}
 \indexentry{Elektrisk susceptibilitet $\chi _{\rm e}$}{127}
-\indexentry{Elektrisk fl{\"o}dest{\"a}thet}{127}
+\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{127}
 \indexentry{Elektrisk susceptibilitet $\chi _{\rm e}$}{127}
 \indexentry{Brytningsindex $n$}{127}
 \indexentry{Dispersion}{127}
 \indexentry{Dubbelbrytning}{127}
 \indexentry{Skal{\"a}r potential $\phi $}{127}
-\indexentry{Elektrisk dipol!Klassisk modell f{\"o}r}{128}
+\indexentry{Elektrisk dipol ${\bf p}$!Klassisk modell f{\"o}r}{128}
 \indexentry{Elektronmoln}{128}
 \indexentry{Atomk{\"a}rna}{128}
 \indexentry{Kvantmekanik!Dipoloperator}{128}
 \indexentry{Multipolmoment}{128}
-\indexentry{Elektrisk dipol}{128}
+\indexentry{Elektrisk dipol ${\bf p}$}{128}
 \indexentry{Dipolmoment!Elektriskt}{129}
 \indexentry{Elektrostatisk kraft}{129}
 \indexentry{Elektronmoln}{129}
 \indexentry{Atomk{\"a}rna}{129}
-\indexentry{Elektrisk f{\"a}ltstyrka}{129}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{129}
 \indexentry{Gauss lag}{129}
 \indexentry{Sf{\"a}risk symmetri}{129}
 \indexentry{Integral!Sluten yt-}{129}
@@ -660,16 +693,16 @@
 \indexentry{Elektrisk polarisationsdensitet}{133}
 \indexentry{Elektronmoln}{133}
 \indexentry{Atomk{\"a}rna}{133}
-\indexentry{Elektrisk f{\"a}ltstyrka}{133}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{133}
 \indexentry{F{\"a}ltlinjer!Elektriska}{133}
-\indexentry{Elektrisk fl{\"o}dest{\"a}thet}{133}
+\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{133}
 \indexentry{Relativ elektrisk permittivitet $\varepsilon _{\rm r}$}{133}
 \indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon _{\rm r}$}{133}
 \indexentry{Elektrisk permittivitet!Vakuumpermittivitet $\varepsilon _0$}{133}
 \indexentry{Atom{\"a}r polarisabilitet $\alpha $}{133}
 \indexentry{Elektrisk susceptibilitet $\chi _{\rm e}$}{133}
 \indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet}{134}
-\indexentry{Elektrisk fl{\"o}dest{\"a}thet}{134}
+\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{134}
 \indexentry{Elektrisk polarisationsdensitet}{134}
 \indexentry{Bundna laddningar}{134}
 \indexentry{Bunden laddningst{\"a}thet $\rho _{\rm b}$}{134}
@@ -679,12 +712,16 @@
 \indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet}{134}
 \indexentry{Elektrisk polarisationsdensitet}{134}
 \indexentry{Randvillkor}{135}
-\indexentry{Hoppvillkor}{135}
+\indexentry{Hoppvillkor|indexsee{Randvillkor}}{99999}
 \indexentry{Dielektrikum!{\"O}verg{\aa }ng mellan olika}{135}
-\indexentry{Hoppvillkor!F{\"o}r elektriska f{\"a}lt i vakuum}{135}
+\indexentry{Randvillkor!F{\"o}r elektriska f{\"a}lt i vakuum}{135}
+\indexentry{Hoppvillkor|indexsee{Randvillkor}}{99999}
 \indexentry{Gauss lag!F{\"o}r elektrisk f{\"a}ltstyrka}{135}
 \indexentry{Stokes teorem}{135}
-\indexentry{Elektrisk fl{\"o}dest{\"a}thet}{136}
+\indexentry{Randvillkor!F{\"o}r elektriska f{\"a}lt mellan olika media}{136}
+\indexentry{Randvillkor!F{\"o}r elektrisk fl{\"o}dest{\"a}thet}{136}
+\indexentry{Hoppvillkor|indexsee{Randvillkor}}{99999}
+\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{136}
 \indexentry{Gauss lag}{136}
 \indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon _{\rm r}$}{136}
 \indexentry{Laddningst{\"a}thet!Yt-}{136}
@@ -695,6 +732,7 @@
 \indexentry{Clausius--Mossotti-relationen}{137}
 \indexentry{Mossotti, Ottaviano-Fabrizio (1791--1863)}{137}
 \indexentry{Clausius, Rudolf (1822--1888)}{137}
+\indexentry{Hoppvillkor|indexsee{Randvillkor}}{99999}
 \indexentry{Dipolmodellen av magneter}{140}
 \indexentry{Magnetiska monopoler!Icke-existens av}{140}
 \indexentry{Elektrisk dipol ${\bf p}$}{140}
@@ -734,255 +772,283 @@
 \indexentry{Dipolmoment!Magnetiskt}{144}
 \indexentry{K{\"a}llpunkt ${\bf x}'$}{144}
 \indexentry{Magnetisering ${\bf M}$}{144}
-\indexentry{Partiell integration}{145}
-\indexentry{Tricket $\displaystyle \nabla {{1}\over {\char 124}{\bf x}-{\bf x}'{\char 124}} =-{{({\bf x}-{\bf x}')}\over {{\char 124}{\bf x}-{\bf x}'{\char 124}^3}}$}{145}
-\indexentry{Stokes teorem}{146}
-\indexentry{Vektorpotential ${\bf A}$}{146}
-\indexentry{Gauss lag}{146}
-\indexentry{Bunden volymstr{\"o}m ${\bf J}_{\rm b}$}{147}
-\indexentry{Bunden ytstr{\"o}m ${\bf K}_{\rm b}$}{147}
-\indexentry{Vektorpotential ${\bf A}$!Ekvivalenta volym- och ytstr{\"o}mmar}{147}
-\indexentry{Multipolutveckling!Klassificering av moment}{149}
-\indexentry{Monopol}{149}
-\indexentry{Dipol}{149}
-\indexentry{Kvadrupol}{149}
-\indexentry{Oktopol}{149}
-\indexentry{Hexadecapol}{149}
-\indexentry{Dotriacontapol}{149}
-\indexentry{Dipolapproximationen}{149}
-\indexentry{Dipolmoment!Elektriskt}{149}
-\indexentry{Dipolmoment!Magnetiskt}{149}
-\indexentry{Multipolutveckling}{151}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{151}
-\indexentry{Antenner}{151}
-\indexentry{Molekyler}{151}
-\indexentry{Magnetisk permeabilitet!Vakuumpermeabilitet $\mu _0$}{151}
-\indexentry{Magnetisk permeabilitet!Relativ permeabilitet $\mu _{\rm r}$}{151}
-\indexentry{Skal{\"a}r potential $\phi $}{151}
-\indexentry{Vektorpotential ${\bf A}$}{151}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{151}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{151}
-\indexentry{Dipol!Elektrisk}{152}
-\indexentry{Laddningsf{\"o}rdelning!Distribution f{\"o}r punktladdning}{152}
-\indexentry{Punktladdning}{152}
-\indexentry{Skal{\"a}r potential $\phi $}{153}
-\indexentry{Dipol}{153}
-\indexentry{Oktopol}{153}
-\indexentry{Dotriacontapol}{153}
-\indexentry{Integral!Volym-}{153}
+\indexentry{Partiell integration}{146}
+\indexentry{Tricket $\displaystyle \nabla {{1}\over {\char 124}{\bf x}-{\bf x}'{\char 124}} =-{{({\bf x}-{\bf x}')}\over {{\char 124}{\bf x}-{\bf x}'{\char 124}^3}}$}{146}
+\indexentry{Stokes teorem}{147}
+\indexentry{Vektorpotential ${\bf A}$}{147}
+\indexentry{Gauss lag}{147}
+\indexentry{Bunden volymstr{\"o}m ${\bf J}_{\rm b}$}{148}
+\indexentry{Bunden ytstr{\"o}m ${\bf K}_{\rm b}$}{148}
+\indexentry{Vektorpotential ${\bf A}$!Ekvivalenta volym- och ytstr{\"o}mmar}{148}
+\indexentry{Multipolutveckling!Klassificering av moment}{151}
+\indexentry{Monopol}{151}
+\indexentry{Dipol}{151}
+\indexentry{Kvadrupol}{151}
+\indexentry{Oktopol}{151}
+\indexentry{Hexadecapol}{151}
+\indexentry{Dotriacontapol}{151}
+\indexentry{Dipolapproximationen}{151}
+\indexentry{Dipolmoment!Elektriskt}{151}
+\indexentry{Dipolmoment!Magnetiskt}{151}
+\indexentry{Multipolutveckling}{153}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{153}
+\indexentry{Antenner}{153}
+\indexentry{Molekyler}{153}
+\indexentry{Magnetisk permeabilitet!Vakuumpermeabilitet $\mu _0$}{153}
+\indexentry{Magnetisk permeabilitet!Relativ permeabilitet $\mu _{\rm r}$}{153}
 \indexentry{Skal{\"a}r potential $\phi $}{154}
+\indexentry{Vektorpotential ${\bf A}$}{154}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{154}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{154}
 \indexentry{Dipol!Elektrisk}{154}
-\indexentry{Kvadrupol}{156}
-\indexentry{Hexadecapol}{156}
-\indexentry{Hexacontatetrapol}{156}
+\indexentry{Laddningsf{\"o}rdelning!Distribution f{\"o}r punktladdning}{154}
+\indexentry{Punktladdning}{154}
+\indexentry{Skal{\"a}r potential $\phi $}{155}
+\indexentry{Dipol}{155}
+\indexentry{Oktopol}{155}
+\indexentry{Dotriacontapol}{155}
+\indexentry{Integral!Volym-}{155}
+\indexentry{Skal{\"a}r potential $\phi $}{156}
 \indexentry{Dipol!Elektrisk}{156}
-\indexentry{Multipolutveckling!Klassificering av moment}{156}
-\indexentry{Monopol}{156}
-\indexentry{Dipol}{156}
-\indexentry{Kvadrupol}{156}
-\indexentry{Oktopol}{156}
-\indexentry{Hexadecapol}{156}
-\indexentry{Dotriacontapol}{156}
-\indexentry{Hexacontatetrapol}{156}
-\indexentry{Multipolutveckling!F{\"o}r skal{\"a}r potential $\phi $}{159}
-\indexentry{Multipolutveckling!Av laddningst{\"a}thet $\rho $}{159}
-\indexentry{Taylor-utveckling}{159}
-\indexentry{Maclaurin-utveckling}{159}
-\indexentry{Skal{\"a}r potential $\phi $}{159}
-\indexentry{Taylor-utveckling}{160}
-\indexentry{Maclaurin-utveckling}{160}
-\indexentry{Skal{\"a}r potential $\phi $}{160}
-\indexentry{Taylor-utveckling}{160}
-\indexentry{Maclaurin-utveckling}{160}
-\indexentry{Skal{\"a}r potential $\phi $!Multipolutveckling}{160}
-\indexentry{Multipolutveckling!F{\"o}r vektorpotential ${\bf A}$}{162}
-\indexentry{Multipolutveckling!Av str{\"o}mt{\"a}thet ${\bf J}$}{162}
+\indexentry{Kvadrupol}{158}
+\indexentry{Hexadecapol}{158}
+\indexentry{Hexacontatetrapol}{158}
+\indexentry{Dipol!Elektrisk}{158}
+\indexentry{Multipolutveckling!Klassificering av moment}{158}
+\indexentry{Monopol}{158}
+\indexentry{Dipol}{158}
+\indexentry{Kvadrupol}{158}
+\indexentry{Oktopol}{158}
+\indexentry{Hexadecapol}{158}
+\indexentry{Dotriacontapol}{158}
+\indexentry{Hexacontatetrapol}{158}
+\indexentry{Multipolutveckling!F{\"o}r skal{\"a}r potential $\phi $}{161}
+\indexentry{Multipolutveckling!Av laddningst{\"a}thet $\rho $}{161}
+\indexentry{Taylor-utveckling}{161}
+\indexentry{Maclaurin-utveckling}{161}
+\indexentry{Skal{\"a}r potential $\phi $}{161}
 \indexentry{Taylor-utveckling}{162}
 \indexentry{Maclaurin-utveckling}{162}
-\indexentry{Vektorpotential ${\bf A}$!Multipolutveckling}{162}
-\indexentry{Magnetiska monopoler!Icke-existens av, statiskt}{162}
-\indexentry{Magnetiska monopoler!Fr{\aa }n multipolutveckling av vektorpotential}{162}
-\indexentry{Vektorpotential ${\bf A}$!Magnetisk monopolterm}{162}
-\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{162}
-\indexentry{Vektorpotential ${\bf A}$!Magnetiska monopolterm}{163}
-\indexentry{Magnetiskt dipolmoment!Fr{\aa }n multipolutveckling av vektorpotential}{164}
-\indexentry{Vektorpotential ${\bf A}$!Magnetiskt dipolmoment}{164}
-\indexentry{Magnetiskt kvadrupolmoment!Fr{\aa }n multipolutveckling av vektorpotential}{164}
-\indexentry{Vektorpotential ${\bf A}$!Magnetiskt kvadrupolmoment}{164}
-\indexentry{Magnetiska monopoler!Icke-existens av, dynamiskt}{165}
-\indexentry{Dipolapproximationen}{166}
-\indexentry{Skal{\"a}r potential $\phi $}{166}
-\indexentry{Vektorpotential ${\bf A}$}{166}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{166}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{166}
-\indexentry{Magnetiska monopoler!Icke-existens av, statiskt}{166}
-\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{169}
-\indexentry{Kontinuitetsekvationen}{169}
-\indexentry{Maxwells ekvationer!Differentialform}{169}
-\indexentry{Maxwells ekvationer!Integralform}{169}
-\indexentry{Amp\`eres lag}{169}
-\indexentry{Faradays lag}{169}
-\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{169}
-\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{169}
-\indexentry{Elektromagnetiska v{\aa }gekvationer}{169}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{169}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{169}
-\indexentry{Amp\`eres lag!Maxwells generalisering av}{171}
-\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{172}
-\indexentry{Maxwell, James Clerk (1831--1879)}{172}
-\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Fria laddningar}{172}
-\indexentry{F{\"o}rskjutningsstr{\"o}m}{172}
-\indexentry{Elektrisk permittivitet!Vakuumpermittivitet $\varepsilon _0$}{172}
-\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{172}
-\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{172}
-\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{173}
-\indexentry{Maxwell, James Clerk (1831--1879)!{\it The Law of Total Currents}}{173}
-\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Bundna laddningar}{173}
-\indexentry{Maxwells ekvationer}{174}
-\indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon _{\rm r}$}{174}
-\indexentry{Magnetisk permeabilitet!Relativ permeabilitet $\mu _{\rm r}$}{174}
-\indexentry{Maxwells ekvationer!Differentialform}{174}
-\indexentry{Maxwells ekvationer!Integralform}{174}
-\indexentry{Amp\`eres lag}{174}
-\indexentry{Faradays lag}{174}
-\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{174}
-\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{174}
-\indexentry{Konstitutiva relationer}{174}
-\indexentry{SI-enheter}{174}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{174}
-\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{174}
-\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{174}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{174}
-\indexentry{Magnetisk f{\"a}ltstyrka ${\bf H}$}{174}
-\indexentry{Magnetisering ${\bf M}$}{174}
-\indexentry{Heaviside, Oliver (1850--1925)}{174}
-\indexentry{Gibbs, Josiah Willard (1839--1903)}{174}
-\indexentry{Hertz, Heinrich (1857--1894)}{174}
-\indexentry{Elektromagnetiska v{\aa }gekvationer!H{\"a}rledning fr{\aa }n Maxwells ekvationer}{175}
-\indexentry{Amp\`eres lag}{175}
-\indexentry{Faradays lag}{175}
-\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{175}
-\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{175}
-\indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon _{\rm r}$}{175}
-\indexentry{Amp\`eres lag}{175}
-\indexentry{Faradays lag}{175}
-\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{175}
-\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{175}
-\indexentry{Magnetisk permeabilitet!Relativ permeabilitet $\mu _{\rm r}$}{175}
-\indexentry{Elektromagnetiska v{\aa }gekvationer!H{\"a}rledning fr{\aa }n Maxwells ekvationer}{176}
-\indexentry{Elektromagnetiska v{\aa }gekvationer!Gemensam k{\"a}llterm}{176}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$!V{\aa }gekvation f{\"o}r}{176}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$!V{\aa }gekvation f{\"o}r}{176}
-\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{176}
-\indexentry{Magnetisering ${\bf M}$}{176}
-\indexentry{Elektrisk polarisationsdensitet ${\bf P}$!Kontra magnetisering}{177}
-\indexentry{Magnetisering ${\bf M}$!Kontra elektrisk polarisationsdensitet}{177}
-\indexentry{Elektrostatik!Fr{\aa }n elektromagnetisk v{\aa }gekvation}{178}
-\indexentry{Magnetostatik!Fr{\aa }n elektromagnetisk v{\aa }gekvation}{178}
-\indexentry{Maxwells ekvationer!Differentialform}{179}
-\indexentry{Maxwells ekvationer!Integralform}{179}
-\indexentry{Amp\`eres lag}{179}
-\indexentry{Faradays lag}{179}
-\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{179}
-\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{179}
-\indexentry{Konstitutiva relationer}{179}
-\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Fria laddningar}{181}
-\indexentry{Laddningst{\"a}thet!Fria laddningar $\rho _{\rm f}$}{181}
-\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{181}
-\indexentry{Magnetisering ${\bf M}$}{181}
-\indexentry{Planv{\aa }guppdelning}{181}
-\indexentry{Elektromagnetisk v{\aa }gekvation}{181}
-\indexentry{d'Alembert, Jean le Rond (1717--1783)!d'Alemberts l{\"o}sningsmetod (1747)}{181}
-\indexentry{Planv{\aa }guppdelning}{181}
-\indexentry{Elektromagnetisk v{\aa }gekvation!I homogent dielektrikum}{183}
-\indexentry{Homogent medium}{183}
-\indexentry{Elektromagnetisk v{\aa }gekvation}{183}
-\indexentry{Laddningst{\"a}thet!Fria laddningar $\rho _{\rm f}$}{183}
+\indexentry{Skal{\"a}r potential $\phi $}{162}
+\indexentry{Taylor-utveckling}{162}
+\indexentry{Maclaurin-utveckling}{162}
+\indexentry{Skal{\"a}r potential $\phi $!Multipolutveckling}{162}
+\indexentry{Multipolutveckling!F{\"o}r vektorpotential ${\bf A}$}{164}
+\indexentry{Multipolutveckling!Av str{\"o}mt{\"a}thet ${\bf J}$}{164}
+\indexentry{Taylor-utveckling}{164}
+\indexentry{Maclaurin-utveckling}{164}
+\indexentry{Vektorpotential ${\bf A}$!Multipolutveckling}{164}
+\indexentry{Magnetiska monopoler!Icke-existens av, statiskt}{165}
+\indexentry{Magnetiska monopoler!Fr{\aa }n multipolutveckling av vektorpotential}{165}
+\indexentry{Vektorpotential ${\bf A}$!Magnetisk monopolterm}{165}
+\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{165}
+\indexentry{Vektorpotential ${\bf A}$!Magnetiska monopolterm}{165}
+\indexentry{Magnetiskt dipolmoment!Fr{\aa }n multipolutveckling av vektorpotential}{166}
+\indexentry{Vektorpotential ${\bf A}$!Magnetiskt dipolmoment}{166}
+\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$}{166}
+\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{166}
+\indexentry{Kontinuitetsekvationen|indexsee{Lagen om att laddning inte kan f{\"o}rsvinna}}{99999}
+\indexentry{Magnetiskt kvadrupolmoment!Fr{\aa }n multipolutveckling av vektorpotential}{166}
+\indexentry{Vektorpotential ${\bf A}$!Magnetiskt kvadrupolmoment}{166}
+\indexentry{Magnetiska monopoler!Icke-existens av, dynamiskt}{167}
+\indexentry{Dipolapproximationen}{168}
+\indexentry{Skal{\"a}r potential $\phi $}{168}
+\indexentry{Vektorpotential ${\bf A}$}{168}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{168}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{168}
+\indexentry{Magnetiska monopoler!Icke-existens av, statiskt}{168}
+\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{171}
+\indexentry{Kontinuitetsekvationen}{171}
+\indexentry{Maxwells ekvationer!Differentialform}{171}
+\indexentry{Maxwells ekvationer!Integralform}{171}
+\indexentry{Amp{\`e}res lag}{171}
+\indexentry{Faradays lag}{171}
+\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{171}
+\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{171}
+\indexentry{Elektromagnetiska v{\aa }gekvationer}{171}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{171}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{171}
+\indexentry{Biot--Savarts lag}{173}
+\indexentry{Amp{\`e}res lag!F{\"o}r statiska magnetiska f{\"a}lt}{173}
+\indexentry{Faradays induktionslag}{173}
+\indexentry{Lorentz-kraften ${\bf F}_{\rm m}=q\,{\bf v}\times {\bf B}$}{173}
+\indexentry{Amp{\`e}re, Andr{\'e}-Marie (1775--1836)}{173}
+\indexentry{Maxwell, James Clerk (1831--1879)}{173}
+\indexentry{Maxwells ekvationer}{173}
+\indexentry{Amp{\`e}res lag!Maxwells generalisering av}{174}
+\indexentry{Thomson, Joseph John (1856--1940)}{174}
+\indexentry{Thomson, George Paget (1892--1975)}{174}
+\indexentry{Elektron}{174}
+\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{174}
+\indexentry{Lagen om att laddning inte kan f{\"o}rsvinna}{175}
+\indexentry{Maxwell, James Clerk (1831--1879)}{175}
+\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Fria laddningar}{175}
+\indexentry{F{\"o}rskjutningsstr{\"o}m}{175}
+\indexentry{Elektrisk permittivitet!Vakuumpermittivitet $\varepsilon _0$}{175}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{175}
+\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{176}
+\indexentry{Maxwell, James Clerk (1831--1879)!{\it The Law of Total Currents}}{176}
+\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Bundna laddningar}{176}
+\indexentry{Maxwells ekvationer}{177}
+\indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon _{\rm r}$}{177}
+\indexentry{Magnetisk permeabilitet!Relativ permeabilitet $\mu _{\rm r}$}{177}
+\indexentry{Maxwells ekvationer!Differentialform}{177}
+\indexentry{Maxwells ekvationer!Integralform}{177}
+\indexentry{Amp{\`e}res lag}{177}
+\indexentry{Faradays lag}{177}
+\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{177}
+\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{177}
+\indexentry{Konstitutiva relationer}{177}
+\indexentry{SI-enheter}{177}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{177}
+\indexentry{Elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{177}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{177}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{177}
+\indexentry{Magnetisk f{\"a}ltstyrka ${\bf H}$}{177}
+\indexentry{Magnetisering ${\bf M}$}{177}
+\indexentry{Heaviside, Oliver (1850--1925)}{177}
+\indexentry{Gibbs, Josiah Willard (1839--1903)}{177}
+\indexentry{Hertz, Heinrich (1857--1894)}{177}
+\indexentry{Elektromagnetiska v{\aa }gekvationer!H{\"a}rledning fr{\aa }n Maxwells ekvationer}{178}
+\indexentry{Amp{\`e}res lag}{178}
+\indexentry{Faradays lag}{178}
+\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{178}
+\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{178}
+\indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon _{\rm r}$}{178}
+\indexentry{Amp{\`e}res lag}{178}
+\indexentry{Faradays lag}{178}
+\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{178}
+\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{178}
+\indexentry{Magnetisk permeabilitet!Relativ permeabilitet $\mu _{\rm r}$}{178}
+\indexentry{Elektromagnetiska v{\aa }gekvationer!H{\"a}rledning fr{\aa }n Maxwells ekvationer}{179}
+\indexentry{Elektromagnetiska v{\aa }gekvationer!Gemensam k{\"a}llterm}{179}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$!V{\aa }gekvation f{\"o}r}{179}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$!V{\aa }gekvation f{\"o}r}{179}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{179}
+\indexentry{Magnetisering ${\bf M}$}{179}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$!Kontra magnetisering}{180}
+\indexentry{Magnetisering ${\bf M}$!Kontra elektrisk polarisationsdensitet}{180}
+\indexentry{Elektrostatik!Fr{\aa }n elektromagnetisk v{\aa }gekvation}{181}
+\indexentry{Magnetostatik!Fr{\aa }n elektromagnetisk v{\aa }gekvation}{181}
+\indexentry{Maxwells ekvationer!Differentialform}{182}
+\indexentry{Maxwells ekvationer!Integralform}{182}
+\indexentry{Amp{\`e}res lag}{182}
+\indexentry{Faradays lag}{182}
+\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{182}
+\indexentry{Gauss lag!F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{182}
+\indexentry{Konstitutiva relationer}{182}
 \indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Fria laddningar}{183}
+\indexentry{Laddningst{\"a}thet!Fria laddningar $\rho _{\rm f}$}{183}
 \indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{183}
-\indexentry{Elektrisk polarisationsdensitet ${\bf P}$!Linearitet}{183}
-\indexentry{Polarisationsdensitet {\bf P}!Elektrisk}{183}
 \indexentry{Magnetisering ${\bf M}$}{183}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$!Divergens f{\"o}r}{183}
-\indexentry{Plana elektromagnetiska f{\"a}lt}{184}
-\indexentry{d'Alembert, Jean le Rond (1717--1783)!d'Alemberts l{\"o}sningsmetod (1747)}{184}
-\indexentry{d'Alembert, Jean le Rond (1717--1783)!d'Alembert-operator}{185}
-\indexentry{d'Alembert, Jean le Rond (1717--1783)!Integration of d'Alemberts transformerade v{\aa }gekvation}{186}
-\indexentry{Motpropagerande v{\aa }gor}{186}
-\indexentry{Brytningsindex $n$}{186}
-\indexentry{Ljushastighet!I dielektrikum, $c$}{186}
-\indexentry{Ljushastighet!I vakuum, $c_0$}{186}
-\indexentry{Magnetisk permeabilitet!Vakuumpermeabilitet $\mu _0$}{186}
-\indexentry{Elektrisk permittivitet!Vakuumpermittivitet $\varepsilon _0$}{186}
-\indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon $}{186}
-\indexentry{Initialvillkor f{\"o}r v{\aa }gpropagation}{186}
-\indexentry{Tidsharmoniska f{\"a}lt}{187}
-\indexentry{Planv{\aa }guppdelning}{187}
-\indexentry{Komplexv{\"a}rda f{\"a}ltenvelopper}{187}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$!Komplexv{\"a}rd envelopp}{187}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$!Komplexv{\"a}rd envelopp}{187}
-\indexentry{V{\aa }gvektor ${\bf k}$}{187}
-\indexentry{von Helmholtz, Hermann (1821--1894)}{187}
-\indexentry{Laplace-operatorn!Egenv{\"a}rdesproblem f{\"o}r}{187}
-\indexentry{Komplexv{\"a}rda f{\"a}ltenvelopper}{188}
-\indexentry{Ortogonalitet mellan f{\"a}lt och v{\aa }gvektor}{188}
-\indexentry{V{\aa }gvektor ${\bf k}$}{188}
-\indexentry{Poynting-vektorn ${\bf S}$!Effekt transporterat av elektromagnetiskt f{\"a}lt}{188}
-\indexentry{Skal{\"a}r potential $\phi $!Elektrodynamisk}{191}
-\indexentry{Vektorpotential ${\bf A}$!Elektrodynamisk}{191}
-\indexentry{Lorenz-villkoret}{191}
-\indexentry{Lorenz-villkoret!{\it Lorenz gauge}}{191}
-\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{191}
-\indexentry{Elektromagnetisk v{\aa }gekvation}{193}
-\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Fria laddningar, ${\bf J}_{\rm f}$}{193}
-\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{193}
-\indexentry{Magnetisering ${\bf M}$}{193}
-\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{193}
-\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{193}
-\indexentry{Elektromagnetisk v{\aa }gekvation!Gemensam k{\"a}llterm}{193}
+\indexentry{Planv{\aa }guppdelning}{183}
+\indexentry{Elektromagnetisk v{\aa }gekvation}{183}
+\indexentry{d'Alembert, Jean le Rond (1717--1783)!d'Alemberts l{\"o}sningsmetod (1747)}{183}
+\indexentry{Planv{\aa }guppdelning}{183}
+\indexentry{Elektromagnetisk v{\aa }gekvation!I homogent dielektrikum}{185}
+\indexentry{Homogent medium}{185}
+\indexentry{Elektromagnetisk v{\aa }gekvation}{185}
+\indexentry{Laddningst{\"a}thet!Fria laddningar $\rho _{\rm f}$}{185}
+\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Fria laddningar}{185}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{185}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$!Linearitet}{185}
+\indexentry{Polarisationsdensitet {\bf P}!Elektrisk}{185}
+\indexentry{Magnetisering ${\bf M}$}{185}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$!Divergens f{\"o}r}{185}
+\indexentry{Plana elektromagnetiska f{\"a}lt}{186}
+\indexentry{d'Alembert, Jean le Rond (1717--1783)!d'Alemberts l{\"o}sningsmetod (1747)}{186}
+\indexentry{d'Alembert, Jean le Rond (1717--1783)!d'Alembert-operator}{187}
+\indexentry{d'Alembert, Jean le Rond (1717--1783)!Integration of d'Alemberts transformerade v{\aa }gekvation}{188}
+\indexentry{Motpropagerande v{\aa }gor}{188}
+\indexentry{Brytningsindex $n$}{188}
+\indexentry{Ljushastighet!I dielektrikum, $c$}{188}
+\indexentry{Ljushastighet!I vakuum, $c_0$}{188}
+\indexentry{Magnetisk permeabilitet!Vakuumpermeabilitet $\mu _0$}{188}
+\indexentry{Elektrisk permittivitet!Vakuumpermittivitet $\varepsilon _0$}{188}
+\indexentry{Elektrisk permittivitet!Relativ permittivitet $\varepsilon $}{188}
+\indexentry{Initialvillkor f{\"o}r v{\aa }gpropagation}{189}
+\indexentry{Tidsharmoniska f{\"a}lt}{189}
+\indexentry{Planv{\aa }guppdelning}{189}
+\indexentry{Harmoniska v{\aa }gor}{189}
+\indexentry{V{\aa }gtal $k=|{\bf k}|$}{189}
+\indexentry{Vinkelfrekvens $\omega $}{189}
+\indexentry{Komplexv{\"a}rda f{\"a}ltenvelopper}{190}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$!Komplexv{\"a}rd envelopp}{190}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$!Komplexv{\"a}rd envelopp}{190}
+\indexentry{V{\aa }gtal $k=|{\bf k}|$}{190}
+\indexentry{Vinkelfrekvens $\omega $}{190}
+\indexentry{V{\aa }gvektor ${\bf k}$}{190}
+\indexentry{von Helmholtz, Hermann (1821--1894)}{190}
+\indexentry{Laplace-operatorn!Egenv{\"a}rdesproblem f{\"o}r}{190}
+\indexentry{Komplexv{\"a}rda f{\"a}ltenvelopper}{191}
+\indexentry{Ortogonalitet mellan f{\"a}lt och v{\aa }gvektor}{191}
+\indexentry{V{\aa }gvektor ${\bf k}$}{191}
+\indexentry{Poynting-vektorn ${\bf S}$!Effekt transporterat av elektromagnetiskt f{\"a}lt}{191}
+\indexentry{Skal{\"a}r potential $\phi $!Elektrodynamisk}{193}
+\indexentry{Vektorpotential ${\bf A}$!Elektrodynamisk}{193}
+\indexentry{Lorenz-villkoret}{193}
+\indexentry{Lorenz-villkoret!{\it Lorenz gauge}}{193}
 \indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{193}
-\indexentry{Skal{\"a}r potential $\phi $!Analogi med gravitation}{194}
-\indexentry{Elektrostatiskt f{\"a}lt!Analogi med gravitationsf{\"a}lt}{194}
-\indexentry{Potentiell energi!Elektrostatisk}{194}
+\indexentry{Elektromagnetisk v{\aa }gekvation}{195}
+\indexentry{Str{\"o}mt{\"a}thet ${\bf J}$!Fria laddningar, ${\bf J}_{\rm f}$}{195}
+\indexentry{Elektrisk polarisationsdensitet ${\bf P}$}{195}
+\indexentry{Magnetisering ${\bf M}$}{195}
+\indexentry{Elektrisk f{\"a}ltstyrka ${\bf E}$}{195}
+\indexentry{Magnetisk fl{\"o}dest{\"a}thet ${\bf B}$}{195}
+\indexentry{Elektromagnetisk v{\aa }gekvation!Gemensam k{\"a}llterm}{195}
 \indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{195}
-\indexentry{Skal{\"a}r potential $\phi $!Elektrodynamisk}{195}
-\indexentry{Vektorpotential ${\bf A}$!Elektrodynamisk}{195}
-\indexentry{Magnetiska monopoler!Icke-existens av}{195}
-\indexentry{Elektromagnetisk v{\aa }gekvation!f{\"o}r retarderade potentialer}{196}
-\indexentry{Poissons ekvation}{196}
-\indexentry{Poissons ekvation!L{\"o}sningar p{\aa } integralform}{196}
-\indexentry{Amp\`eres lag}{196}
-\indexentry{Biot--Savarts lag}{196}
-\indexentry{Ljushastighet!I dielektrikum, $c$}{196}
-\indexentry{Ljushastighet!I vakuum, $c_0$}{196}
-\indexentry{Brytningsindex $n$}{196}
-\indexentry{Retarderad tid!Tidsf{\"o}rdr{\"o}jning}{196}
-\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{197}
-\indexentry{Amp\`eres lag}{197}
-\indexentry{Konstitutiva relationer}{197}
-\indexentry{Skal{\"a}r potential $\phi $!V{\aa }gekvation f{\"o}r}{198}
-\indexentry{Gauge-transform}{198}
-\indexentry{Vektorpotential ${\bf A}$}{198}
-\indexentry{Gauge-transformation}{199}
-\indexentry{Lorenz-villkoret!{\it Lorenz gauge}}{200}
-\indexentry{Gauge-funktion $\psi $}{200}
-\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{201}
-\indexentry{Lorenz-villkoret!{\it Lorenz gauge}}{201}
-\indexentry{Coulomb-villkoret!{\it Coulomb gauge}}{202}
-\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential p{\aa } integralform}{203}
-\indexentry{Halvv{\aa }gsantenn}{205}
-\indexentry{Antenn!Halvv{\aa }gsantenn}{205}
-\indexentry{Elektrodynamik}{207}
+\indexentry{Skal{\"a}r potential $\phi $!Analogi med gravitation}{196}
+\indexentry{Elektrostatiskt f{\"a}lt!Analogi med gravitationsf{\"a}lt}{196}
+\indexentry{Potentiell energi!Elektrostatisk}{196}
+\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{200}
+\indexentry{Skal{\"a}r potential $\phi $!Elektrodynamisk}{200}
+\indexentry{Vektorpotential ${\bf A}$!Elektrodynamisk}{200}
+\indexentry{Magnetiska monopoler!Icke-existens av}{200}
+\indexentry{Elektromagnetisk v{\aa }gekvation!f{\"o}r retarderade potentialer}{201}
+\indexentry{Poissons ekvation}{201}
+\indexentry{Poissons ekvation!L{\"o}sningar p{\aa } integralform}{201}
+\indexentry{Amp{\`e}res lag}{201}
+\indexentry{Biot--Savarts lag}{201}
+\indexentry{Ljushastighet!I dielektrikum, $c$}{201}
+\indexentry{Ljushastighet!I vakuum, $c_0$}{201}
+\indexentry{Brytningsindex $n$}{201}
+\indexentry{Retarderad tid!Tidsf{\"o}rdr{\"o}jning}{201}
+\indexentry{Gauss lag!F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$}{202}
+\indexentry{Amp{\`e}res lag}{202}
+\indexentry{Konstitutiva relationer}{202}
+\indexentry{Skal{\"a}r potential $\phi $!V{\aa }gekvation f{\"o}r}{204}
+\indexentry{Gauge-transform}{204}
+\indexentry{Vektorpotential ${\bf A}$}{204}
+\indexentry{Gauge-transformation}{205}
+\indexentry{Lorenz-villkoret!{\it Lorenz gauge}}{206}
+\indexentry{Gauge-funktion $\psi $}{206}
 \indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{207}
-\indexentry{Skal{\"a}r potential $\phi $!Elektrodynamisk}{209}
-\indexentry{Vektorpotential ${\bf A}$!Elektrodynamisk}{209}
-\indexentry{Gauge-transform}{209}
-\indexentry{Gauge-funktion}{209}
+\indexentry{Lorenz-villkoret!{\it Lorenz gauge}}{207}
+\indexentry{Coulomb-villkoret!{\it Coulomb gauge}}{208}
 \indexentry{Lorenz-villkoret}{209}
-\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{209}
-\indexentry{Retarderad tid!Tidsf{\"o}rdr{\"o}jning}{209}
-\indexentry{Retarderade potentialer!f{\"o}r cylindrisk rak antenn}{213}
-\indexentry{Dipolantenn}{213}
-\indexentry{Lorentz, Hendrik Antoon (1853--1928)}{214}
-\indexentry{Lorenz, Ludvig (1829--1891)}{214}
-\indexentry{Gauge-transformation}{215}
+\indexentry{Lorenz-villkoret!Gauge-transformation}{209}
+\indexentry{Lorentz, Hendrik Antoon (1853--1928)}{209}
+\indexentry{Lorenz, Ludvig (1829--1891)}{209}
+\indexentry{Lorenz-villkoret!V{\aa }gekvationer f{\"o}r potentialer}{209}
+\indexentry{Lorenz-villkoret!Retarderade potentialer}{209}
+\indexentry{de Coulomb, Charles-Augustin (1736--1806)}{209}
+\indexentry{Coulomb-villkoret!Gauge-transformation}{209}
+\indexentry{Coulomb-villkoret!V{\aa }gekvationer f{\"o}r potentialer}{209}
+\indexentry{Coulomb-villkoret!{\"O}gonblicklig skal{\"a}r potential}{209}
+\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential p{\aa } integralform}{210}
+\indexentry{Halvv{\aa }gsantenn}{212}
+\indexentry{Antenn!Halvv{\aa }gsantenn}{212}
+\indexentry{Elektrodynamik}{214}
+\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{214}
+\indexentry{Skal{\"a}r potential $\phi $!Elektrodynamisk}{216}
+\indexentry{Vektorpotential ${\bf A}$!Elektrodynamisk}{216}
+\indexentry{Gauge-transform}{216}
+\indexentry{Gauge-funktion}{216}
+\indexentry{Lorenz-villkoret}{216}
+\indexentry{Retarderad potential!Tidsf{\"o}rdr{\"o}jd potential}{216}
+\indexentry{Retarderad tid!Tidsf{\"o}rdr{\"o}jning}{216}
+\indexentry{Retarderade potentialer!f{\"o}r cylindrisk rak antenn}{219}
+\indexentry{Dipolantenn}{219}
+\indexentry{Lorentz, Hendrik Antoon (1853--1928)}{220}
+\indexentry{Lorenz, Ludvig (1829--1891)}{220}
+\indexentry{Gauge-transformation}{221}
