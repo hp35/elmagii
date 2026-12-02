@@ -357,7 +357,7 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
 
 \setbox\tablebox=\vbox{%
 \noindent{{\bf Tabell 1}. Analogier mellan gravitation, elektrostatik,
-  magnetostatik och elektrodynamik.}
+  magnetostatik och elektrodynamik.}\par
 \medskip\noindent
 {
   \newdimen\hcellpad
@@ -377,12 +377,12 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
       \hskip\hcellpad
     }%
   }
-
+\hl{%
   \halign{%
   \vrule
 %%%  \cellbox{70pt}{62pt}{#}\hfil&
-  \hbox to 70pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 62pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 54pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 46pt{\hss#\hss}\vskip\vcellpad}%
 %    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule&
@@ -401,8 +401,8 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
 %    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule&
-  \hbox to 198pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 190pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 192pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 184pt{\hss#\hss}\vskip\vcellpad}%
 %    \vbox{\vskip\vcellpad\hbox to 62pt{\hss\cellstrut#\hss}\vskip\vcellpad}
     \hskip\hcellpad}
   \vrule\cr
@@ -420,7 +420,7 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
     & $
         \eqalign{
           {\bf E}&=-\nabla\phi-{{\partial{\bf A}}\over{\partial t}}\cr
-          ~&~\cr
+          \vphantom{}&\vphantom{}\cr
           {\bf B}&=\nabla\times{\bf A}\cr
         }
       $\cr
@@ -435,7 +435,7 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
     & $W_{\rm g}=-m(\phi_2-\phi_1)$
     & $W_{\rm e}=-q(\phi_2-\phi_1)$
     & $W_{\rm m}=0$
-    & $W_{\rm em}=\int{\bf E}\cdot d{\bf l}$ \cr
+    & $\displaystyle W_{\rm em}=\int{\bf E}\cdot d{\bf l}$ \cr
   \noalign{\hrule}
   {Invarians}
     & $\phi_{\rm g}\quad\to\quad\phi'_{\rm g}=\phi_{\rm g}+C$
@@ -444,12 +444,12 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
     & $
         \eqalign{
           \phi\quad&\to\quad\phi'=\phi-{{\partial\psi}\over{\partial t}}\cr
-          ~&~\cr
+          \vphantom{}&\vphantom{}\cr
           {\bf A}\quad&\to\quad{\bf A}'={\bf A}+\nabla\psi\cr
         }
       $ \cr
   \noalign{\hrule}
-  {Integralform}
+  {\vbox{\hbox{Integral-}\hbox{form}}}
     & $\displaystyle\phi_{\rm g}=\iiint
       {{\rho_{\rm g}({\bf x}')}\over{|{\bf x}-{\bf x}'|}}\,dV'$
     & $\displaystyle\phi=\iiint
@@ -460,11 +460,12 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
         \eqalign{
           \phi&=\iiint
             {{\rho({\bf x}',t')}\over{|{\bf x}-{\bf x}'|}}\,dV'\cr
-          ~&~\cr
+          \vphantom{}&\vphantom{}\cr
           {\bf A}&=\iiint
             {{{\bf J}({\bf x}',t')}\over{|{\bf x}-{\bf x}'|}}\,dV'\cr
-          ~&~\cr
+          \vphantom{}&\vphantom{}\cr
           t'&=t-|{\bf x}-{\bf x}'|/c \cr
+          &\hskip-30pt\hbox{(``Retarderade potentialer'')} \cr
         }
       $ \cr
   \noalign{\hrule}
@@ -474,12 +475,13 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
       \iiint{\bf E}\cdot{\bf D}\,dV'$
     & $\displaystyle U_{\rm m}=-{{1}\over{2\mu_0}}
       \iiint{\bf B}\cdot{\bf H}\,dV'$
-    & $\displaystyle U_{\rm m}=-\iiint\bigg(
-          {{\varepsilon_0}\over{2}}{\bf E}\cdot{\bf D}
-             +{{1}\over{2\mu_0}}{\bf B}\cdot{\bf H}\bigg)\,dV'$ \cr
+    & $\displaystyle U_{\rm m}=-{{1}\over{2}}\iiint\bigg(
+          \varepsilon_0{\bf E}\cdot{\bf D}
+             +\mu^{-1}_0{\bf B}\cdot{\bf H}\bigg)\,dV'$ \cr
 %    & $\displaystyle U_{\rm em}=U_{\rm e}+U_{\rm m}$ \cr
   \noalign{\hrule}
-  }
+  } % Matches \halign{...}
+} % Matches \hl{...}
 }
 }
 \centerline{\rotl\tablebox} % The rotated table
