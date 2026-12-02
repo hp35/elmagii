@@ -371,24 +371,24 @@ och Coulomb-villkoren.
 
     \halign{%
   \vrule
-  \hbox to 58pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 50pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 70pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 62pt{\hss#\hss}\vskip\vcellpad}%
     \hskip\hcellpad}
   \vrule&
-  \hbox to 104pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 118pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
     \hskip\hcellpad}
   \vrule&
-  \hbox to 104pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 118pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
     \hskip\hcellpad}
   \vrule&
-  \hbox to 104pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 128pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 120pt{\hss#\hss}\vskip\vcellpad}%
     \hskip\hcellpad}
   \vrule&
-  \hbox to 104pt{\hskip\hcellpad
-    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+  \hbox to 118pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 110pt{\hss#\hss}\vskip\vcellpad}%
     \hskip\hcellpad}
   \vrule\cr
   \noalign{\hrule}
@@ -398,7 +398,7 @@ och Coulomb-villkoren.
     & {\bf Magnetostatik}
     & {\bf Elektrodynamik} \cr
   \noalign{\hrule}
-  Fält
+  F{\"a}lt
     & ${\bf g}=-\nabla\phi_{\rm g}$
     & ${\bf E}=-\nabla\phi$
     & ${\bf B}=\nabla\times{\bf A}$
@@ -422,10 +422,15 @@ och Coulomb-villkoren.
     & $W_{\rm em}=\int{\bf E}\cdot d{\bf l}$ \cr
   \noalign{\hrule}
   Invarians
-    &
-    &
-    &
-    & \cr
+    & $\phi_{\rm g}\quad\to\quad\phi'_{\rm g}=\phi_{\rm g}+C$
+    & $\phi\quad\to\quad\phi'=\phi+C$
+    & ${\bf A}\quad\to\quad{\bf A}'={\bf A}+\nabla\psi$
+    & $
+        \eqalign{
+          \phi\quad&\to\quad\phi'=\phi-{{\partial\psi}\over{\partial t}}\cr
+          {\bf A}\quad&\to\quad{\bf A}'={\bf A}+\nabla\psi\cr
+        }
+      $ \cr
   \noalign{\hrule}
   Integralform
     & $\displaystyle\phi_{\rm g}=\iiint
@@ -455,9 +460,7 @@ och Coulomb-villkoren.
     }
   }
 }
-
 \centerline{\rotl\tablebox} % The rotated table
-\bigskip
 \vfill\eject
 
 \section{Kopplingen till {\"a}mnet f{\"o}r dagens f{\"o}rel{\"a}sning}
