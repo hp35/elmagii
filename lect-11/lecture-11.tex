@@ -314,7 +314,6 @@ ${\bf A}$, fr{\aa}n vilken vi ist{\"a}llet f{\aa}r den magnetiska
 fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
 \vfill\eject
 
-
 \section{Sammanfattning av potentialer och analogier}
 \bigskip
 \noindent
@@ -323,13 +322,54 @@ fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
   Lorenz} (1829--1891), inte Hendrik Antoon Lorentz (1853--1928).}
 och Coulomb-villkoren.
 \smallskip
-{
-\newdimen\hcellpad
-\newdimen\vcellpad
-\hcellpad=4pt
-\vcellpad=4pt
-\offinterlineskip
-\halign{%
+
+%
+% Macros specific for the rotation of a table into landscape view. The \rotl
+% and \rotr macros need to be assisted with
+%     "ps2pdf -dAutoRotatePages=/None lecture-11.ps lecture-11.pdf"
+% in order not to also rotate the page containing the rotated table as such.
+%
+\newbox\tablebox
+\newbox\rotatedbox
+\newdimen\tablewidth
+\newdimen\tableheight
+\newdimen\rotdimen
+\def\vspec#1{\special{ps:#1}}
+\def\rotstart#1{%
+  \vspec{gsave currentpoint currentpoint translate
+    #1 neg exch neg exch translate}}
+\def\rotfinish{%
+  \vspec{currentpoint grestore moveto}}
+\def\rotr#1{% Rotate ninety degrees clockwise ("right").
+  \rotdimen=\ht#1
+  \advance\rotdimen by\dp#1
+  \hbox to\rotdimen{%
+    \hskip\ht#1
+    \vbox to\wd#1{%
+      \rotstart{90 rotate}%
+      \box#1\vss}%
+    \hss}%
+  \rotfinish}
+\def\rotl#1{% Rotate ninety degrees counterclockwise ("left").
+  \rotdimen=\ht#1
+  \advance\rotdimen by\dp#1
+  \hbox to\rotdimen{%
+    \vbox to\wd#1{%
+      \vskip\wd#1
+      \rotstart{270 rotate}%
+      \box#1\vss}%
+    \hss}%
+  \rotfinish}
+
+\setbox\tablebox=\vbox{%
+  {
+    \newdimen\hcellpad
+    \newdimen\vcellpad
+    \hcellpad=4pt
+    \vcellpad=4pt
+    \offinterlineskip
+
+    \halign{%
   \vrule
   \hbox to 58pt{\hskip\hcellpad
     \vbox{\vskip\vcellpad\hbox to 50pt{\hss#\hss}\vskip\vcellpad}%
@@ -412,8 +452,11 @@ och Coulomb-villkoren.
       \iiint{\bf B}\cdot{\bf H}\,dV'$
     & $\displaystyle U_{\rm em}=U_{\rm e}+U_{\rm m}$ \cr
   \noalign{\hrule}
+    }
+  }
 }
-}
+
+\centerline{\rotl\tablebox} % The rotated table
 \bigskip
 \vfill\eject
 

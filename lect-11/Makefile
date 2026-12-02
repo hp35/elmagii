@@ -5,11 +5,12 @@
 #
 # Copyright (C) 2025 under GPL 3.0, Fredrik Jonsson
 #
-TEX    = tex
-DVIPS  = dvips
-MKIDX  = makeindex
-PS2PDF = ps2pdf
-TAR    = tar
+TEX     = tex
+DVIPS   = dvips
+MKIDX   = makeindex
+PS2PDF  = ps2pdf
+PDFOPTS =-dAutoRotatePages=/None
+TAR     = tar
 
 srcs = $(wildcard *.tex)
 dvis = $(patsubst %.tex,%.dvi,$(srcs))
@@ -29,11 +30,11 @@ $(pdfs): $(pss)
 	@$(eval BASE = $(shell basename $@ .pdf))
 	@echo "======= Generating plain document (PDF) ============="
 	@echo "Converting plain PS file $< to PDF (target $@)."
-	@$(PS2PDF) $(BASE).ps $(BASE).pdf
+	@$(PS2PDF) $(PDFOPTS) $(BASE).ps $(BASE).pdf
 	@echo "PDF file for $(BASE).ps written to $(BASE).pdf."
 	@echo "======= Generating highlighted document (PDF) ======="
 	@echo "Converting plain PS file $< to PDF (target $@)."
-	@$(PS2PDF) $(BASE)-hl.ps $(BASE)-hl.pdf
+	@$(PS2PDF) $(PDFOPTS) $(BASE)-hl.ps $(BASE)-hl.pdf
 	@echo "PDF file for $(BASE)-hl.ps written to $(BASE)-hl.pdf."
 
 $(pss): $(dvis)

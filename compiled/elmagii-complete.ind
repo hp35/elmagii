@@ -10,7 +10,7 @@
   \item Amp{\`e}re, Andr{\'e}-Marie (1775--1836), xxii, 87, 173
   \item Amp{\`e}re, enhet f{\"o}r str{\"o}m, 89
   \item Amp{\`e}res kraftlag, xiv, 89, 90
-  \item Amp{\`e}res lag, xxx, 171, 177, 178, 182, 199, 200
+  \item Amp{\`e}res lag, xxx, 171, 177, 178, 182, 200, 201
     \subitem Amp{\`e}re--Maxwells elektrodynamiska lag, 10
     \subitem Differentialform, xvi
     \subitem F{\"o}r statiska magnetiska f{\"a}lt, xv, xxii, 85, 99, 
@@ -23,7 +23,7 @@
   \item Anaxagoras (500--428~BC), 87
   \item Anisotropt medium, 132
   \item Antenn
-    \subitem Halvv{\aa }gsantenn, 210
+    \subitem Halvv{\aa }gsantenn, 211
   \item Antenner, 153
   \item Arbete och upplagrad energi
     \subitem Elektrostatisk laddning, xiv, 60
@@ -40,11 +40,11 @@
   \item Beteckningar och SI-enheter, xiii
   \item Biot, Jean-Baptiste (1774--1862), xxii, 93
   \item Biot--Savarts lag, xiv, xxii, xxvii, 93, 107, 117, 119, 173, 
-		199
+		200
     \subitem F{\"o}r str{\"o}mslinga, xiv, 94
     \subitem F{\"o}r str{\"o}mt{\"a}thet, 94
   \item Bohr, Niels (1885--1962), 38
-  \item Brytningsindex $n$, 43, 127, 188, 199
+  \item Brytningsindex $n$, 43, 127, 188, 200
   \item Bunden laddningst{\"a}thet $\rho _{\rm b}$, 134
   \item Bunden volymstr{\"o}m ${\bf J}_{\rm b}$, 142, 148
   \item Bunden ytstr{\"o}m ${\bf K}_{\rm b}$, 142, 148
@@ -58,10 +58,10 @@
   \item Coulomb, enhet f{\"o}r laddning, 39, 89
   \item Coulomb-villkoret
     \subitem ^^c3^^96gonblicklig skal{\"a}r potential, xvii
-    \subitem {\"O}gonblicklig skal{\"a}r potential, 207
-    \subitem {\it Coulomb gauge}, 206
-    \subitem Gauge-transformation, xvii, 207
-    \subitem V{\aa }gekvationer f{\"o}r potentialer, xvii, 207
+    \subitem {\"O}gonblicklig skal{\"a}r potential, 208
+    \subitem {\it Coulomb gauge}, 207
+    \subitem Gauge-transformation, xvii, 208
+    \subitem V{\aa }gekvationer f{\"o}r potentialer, xvii, 208
   \item Coulombs generaliserade lag
     \subitem Coulombintegralen, xiv, 42, 55, 58, 65
   \item Coulombs kraftlag, xiv, xxiii, 38, 39, 41, 43, 55, 94, 107, 117, 
@@ -80,7 +80,7 @@
   \item de Cisternay du Fay, Fran\c {c}ois (1698--1739), xxiii
     \subitem {\it Sixi\`eme m\'emoire sur l'\'electricit\'e (1734)}, 
 		xxiii, 38
-  \item de Coulomb, Charles-Augustin (1736--1806), xvii, xxiii, 38, 207
+  \item de Coulomb, Charles-Augustin (1736--1806), xvii, xxiii, 38, 208
     \subitem  {{\it Second M\'emoire sur l'\'Electricit\'e\break et le Magn\'etisme}}, 
 		38
   \item de Maricourt, Petrus Peregrinus, 87
@@ -91,7 +91,7 @@
   \item Dielektrisk sf{\"a}r, 137
   \item Dipol, xv, 151, 155, 158
     \subitem Elektrisk, 75, 154, 156, 158
-  \item Dipolantenn, 217
+  \item Dipolantenn, 219
   \item Dipolapproximationen, xv, 151, 168
   \item Dipolmodellen av magneter, 140
   \item Dipolmoment
@@ -169,14 +169,14 @@
   \item Elektrisk susceptibilitet $\chi _{\rm e}$, 127, 133
   \item Elektriskt fl{\"o}de $\Phi _{\rm E}$, 44--48
   \item Elektro-kvasistatik, 36
-  \item Elektrodynamik, xvi, 36, 212
+  \item Elektrodynamik, xvi, 36, 213
     \subitem Kvantelektrodynamik, xxiii
     \subitem och elektromagnetism, 36
     \subitem V{\"a}rldskarta, xi
   \item Elektromagnetisk information
     \subitem utbredningshastighet, 37
   \item Elektromagnetisk v{\aa }gekvation, 183, 185, 195
-    \subitem f{\"o}r retarderade potentialer, 199
+    \subitem f{\"o}r retarderade potentialer, 200
     \subitem Gemensam k{\"a}llterm, 195
     \subitem I homogent dielektrikum, 185
     \subitem Tentamensuppgift 1, xxix
@@ -244,16 +244,16 @@
 
   \indexspace
 
-  \item Gauge-funktion, 214
-  \item Gauge-funktion $\psi $, 204
-  \item Gauge-transform, 202, 214
-  \item Gauge-transformation, xvi, 203, 219
+  \item Gauge-funktion, 215
+  \item Gauge-funktion $\psi $, 205
+  \item Gauge-transform, 203, 215
+  \item Gauge-transformation, xvi, 204, 221
   \item Gauss lag, xviii, 55, 91, 129, 131, 136, 147
     \subitem Cylindrisk geometri, 55
     \subitem Differentialform, xvi, 50, 51, 57
     \subitem F{\"o}r elektrisk fl{\"o}dest{\"a}thet, 134
     \subitem F{\"o}r elektrisk fl{\"o}dest{\"a}thet ${\bf D}$, xiv, 171, 
-		177, 178, 182, 200
+		177, 178, 182, 201
     \subitem F{\"o}r elektrisk f{\"a}ltstyrka, 44, 135
     \subitem F{\"o}r magnetisk fl{\"o}dest{\"a}thet ${\bf B}$, xiv, 171, 
 		177, 178, 182
@@ -283,7 +283,7 @@
 
   \indexspace
 
-  \item Halvv{\aa }gsantenn, 210
+  \item Halvv{\aa }gsantenn, 211
   \item Harmoniska v{\aa }gor, 189
   \item Heaviside, Oliver (1850--1925), xxiv, 88, 177
   \item Hertz, Heinrich (1857--1894), 177
@@ -332,7 +332,7 @@
   \item Komplexv{\"a}rda f{\"a}ltenvelopper, 190, 191
   \item Konservativt f{\"a}lt
     \subitem Definition, 3
-  \item Konstitutiva relationer, xiii, 177, 182, 200
+  \item Konstitutiva relationer, xiii, 177, 182, 201
   \item Kontinuitetsekvationen, xiv, 11, 171, 
 		\indexsee{Lagen om att laddning inte kan f{\"o}rsvinna}{99999}
   \item Koordinatsystem, xx
@@ -373,18 +373,18 @@
   \item Linj{\"a}rt system, 130
   \item Ljus, 36
   \item Ljushastighet, 35, 43
-    \subitem I dielektrikum, $c$, 188, 199
-    \subitem I vakuum, $c_0$, 188, 199
-  \item Lorentz, Hendrik Antoon (1853--1928), xvii, xxv, 109, 207, 218
+    \subitem I dielektrikum, $c$, 188, 200
+    \subitem I vakuum, $c_0$, 188, 200
+  \item Lorentz, Hendrik Antoon (1853--1928), xvii, xxv, 109, 208, 220
   \item Lorentz-kraften, 88, 107, 109, 116
   \item Lorentz-kraften ${\bf F}_{\rm m}=q\,{\bf v}\times {\bf B}$, xiv, 
 		4, 173
-  \item Lorenz, Ludvig (1829--1891), xvii, xxvi, 207, 218
-  \item Lorenz-villkoret, xvii, 193, 207, 214
-    \subitem {\it Lorenz gauge}, 193, 204, 205
-    \subitem Gauge-transformation, xvii, 207
-    \subitem Retarderade potentialer, xvii, 207
-    \subitem V{\aa }gekvationer f{\"o}r potentialer, xvii, 207
+  \item Lorenz, Ludvig (1829--1891), xvii, xxvi, 208, 220
+  \item Lorenz-villkoret, xvii, 193, 208, 215
+    \subitem {\it Lorenz gauge}, 193, 205, 206
+    \subitem Gauge-transformation, xvii, 208
+    \subitem Retarderade potentialer, xvii, 208
+    \subitem V{\aa }gekvationer f{\"o}r potentialer, xvii, 208
 
   \indexspace
 
@@ -424,7 +424,7 @@
     \subitem Vakuumpermeabilitet $\mu _0$, 94, 116, 121, 142, 153, 188
   \item Magnetiska monopoler
     \subitem Fr{\aa }n multipolutveckling av vektorpotential, 165
-    \subitem Icke-existens av, 95, 96, 140, 198
+    \subitem Icke-existens av, 95, 96, 140, 199
     \subitem Icke-existens av, dynamiskt, 167
     \subitem Icke-existens av, statiskt, 165, 168
   \item Magnetiska poler, 87
@@ -484,10 +484,10 @@
   \item Plana elektromagnetiska f{\"a}lt, 186
   \item Planv{\aa }guppdelning, 183, 189
   \item Poisson, Sim\'eon Denis (1781--1840), xxvii
-  \item Poissons ekvation, xv, xxvii, 61, 66, 120, 199
+  \item Poissons ekvation, xv, xxvii, 61, 66, 120, 200
     \subitem F{\"o}r skal{\"a}r potential $\phi $, xiv
     \subitem F{\"o}r vektorpotentialen ${\bf A}$, xv
-    \subitem L{\"o}sningar p{\aa } integralform, 199
+    \subitem L{\"o}sningar p{\aa } integralform, 200
   \item Polarisationsdensitet {\bf P}
     \subitem Elektrisk, 185
   \item Portr{\"a}ttgalleri
@@ -514,13 +514,13 @@
   \item Relativ elektrisk permittivitet $\varepsilon _{\rm r}$, 133
   \item Relativitetsteori, 43
   \item Retarderad potential
-    \subitem Tidsf{\"o}rdr{\"o}jd potential, 193, 195, 198, 205, 212, 
-		214
-    \subitem Tidsf{\"o}rdr{\"o}jd potential p{\aa } integralform, 208
+    \subitem Tidsf{\"o}rdr{\"o}jd potential, 193, 195, 199, 206, 213, 
+		215
+    \subitem Tidsf{\"o}rdr{\"o}jd potential p{\aa } integralform, 209
   \item Retarderad tid
-    \subitem Tidsf{\"o}rdr{\"o}jning, 199, 214
+    \subitem Tidsf{\"o}rdr{\"o}jning, 200, 215
   \item Retarderade potentialer
-    \subitem f{\"o}r cylindrisk rak antenn, 217
+    \subitem f{\"o}r cylindrisk rak antenn, 219
   \item Rotation $\nabla \times $, xiv--xvi, xx
     \subitem Av elektrisk f{\"a}ltstyrka ${\bf E}$, xvi
     \subitem Av magnetisk f{\"a}ltstyrka ${\bf H}$, xvi
@@ -542,14 +542,14 @@
   \item Skal{\"a}r potential $\phi $, xv, 58, 120, 127, 154--156, 
 		161, 162, 168
     \subitem Analogi med gravitation, 196
-    \subitem Elektrodynamisk, xvi, 193, 198, 214
+    \subitem Elektrodynamisk, xvi, 193, 199, 215
     \subitem Elektrostatisk, xiv, 58--62, 65--71, 73--76
     \subitem Existens f{\"o}r, xiv
     \subitem Explicit l{\"o}sning till Poissons ekvation, xiv
     \subitem Fr{\aa }n punktladdning $q'$, xiv
     \subitem Multipolutveckling, 162
     \subitem V{\aa }gekvation, xvi
-    \subitem V{\aa }gekvation f{\"o}r, 202
+    \subitem V{\aa }gekvation f{\"o}r, 203
   \item Spegelladdning, 72
     \subitem Cylindriska perfekt ledande gr{\"a}nsytor, 78--82
     \subitem Gr{\"a}nsytor mellan dielektrika, 77
@@ -622,10 +622,10 @@
     \subitem Produktregler, xviii
     \subitem Trippelprodukter, xviii
   \item Vektorpotential ${\bf A}$, xv, 5, 100, 120, 144, 147, 154, 168, 
-		202
+		203
     \subitem Amp{\`e}res lag, 100
     \subitem Ekvivalenta volym- och ytstr{\"o}mmar, 148
-    \subitem Elektrodynamisk, xvi, 193, 198, 214
+    \subitem Elektrodynamisk, xvi, 193, 199, 215
     \subitem Explicit l{\"o}sning, 101
     \subitem Explicit l{\"o}sning till Poissons ekvation, xv
     \subitem Magnetisk monopolterm, 165

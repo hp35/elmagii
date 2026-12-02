@@ -626,7 +626,7 @@
 %
 % File: teach/elmagii/formulas/src/formulas.tex [plain TeX code]
 % Github: https://github.com/elmagii/formulas/
-% Last change: November 18, 2026 [Revision 1.5]
+% Last change: December 2, 2026 [Revision 1.7]
 %
 % This is the primary collection of formulas in the course ``Elektromagnetism
 % II, 1TE626 (2022-2026)'' for Engineering Physics, held 2022-2026, at Uppsala
@@ -769,7 +769,7 @@
 %
 % Header of the compiled collection of formulas.
 %
-\def\versionnumber{1.6}             % Version of this collection of formulas
+\def\versionnumber{1.7}             % Version of this collection of formulas
 \def\versiondate{18 november 2026}  % Timestamp of this collection of formulas
 \def\version{v.\versionnumber\ (\versiondate)}
 \vskip-4pt
@@ -782,7 +782,7 @@
 %
 % File: teach/elmagii/formulas/src/formulas.tex [plain TeX code]
 % Github: https://github.com/elmagii/formulas/
-% Last change: November 18, 2026
+% Last change: December 2, 2026
 %
 % Source for the primary collection of formulas in ``Elektromagnetism II,
 % 1TE626 (2022-2026)'' for Engineering Physics, held 2022-2026, at Uppsala
@@ -1022,12 +1022,12 @@ $\chi_{\rm m}$
 \eqsection{Naturkonstanter}
 \sidx{Naturkonstanter}
 \halign{#\hfil\cr
-  $\varepsilon_0=8.8541878188(14)\times10^{12}\ {\rm F}/{\rm m}$\cr
-  $\mu_0=1.25663706127(20)\times10^{-6}\ {\rm N}/{\rm A}^2$\cr
+  $\varepsilon_0=8.854\,187\,818\,8(14)\times10^{-12}\ {\rm F}/{\rm m}$\cr
+  $\mu_0=1.256\,637\,061\,27(20)\times10^{-6}\ {\rm N}/{\rm A}^2$\cr
   $c_0=299\,792\,458\ {\rm m}/{\rm s}$ (exakt per definition)\cr
-  $e=1.602176634\times10^{-19}\ {\rm C}$ (exakt per definition)\cr
-  $m_{\rm e}=9.1093837139(28)\times10^{-31}\ {\rm kg}$\cr
-  $m_{\rm p}=1.67262192595(52)\times10^{-27}\ {\rm kg}$\cr
+  $e=1.602\,176\,634\times10^{-19}\ {\rm C}$ (exakt per definition)\cr
+  $m_{\rm e}=9.109\,383\,713\,9(28)\times10^{-31}\ {\rm kg}$\cr
+  $m_{\rm p}=1.672\,621\,925\,95(52)\times10^{-27}\ {\rm kg}$\cr
 }
 
 \eqsection{Konstitutiva relationer}
@@ -16154,6 +16154,152 @@ ${\bf A}$, fr{\aa}n vilken vi ist{\"a}llet f{\aa}r den magnetiska
 fl{\"o}dest{\"a}theten som ${\bf B}=\nabla\times{\bf A}$.
 \vfill\eject
 
+\section{Sammanfattning av potentialer och analogier}
+\bigskip
+\noindent
+{\bf Tabell 1}. Sammanfattning av egenskaper hos Lorenz-\numberedfootnote{%
+  Lorenz-villkoret {\"a}r uppkallat efter den danske fysikern {\it Ludvig
+  Lorenz} (1829--1891), inte Hendrik Antoon Lorentz (1853--1928).}
+och Coulomb-villkoren.
+\smallskip
+
+%
+% Macros specific for the rotation of a table into landscape view. The \rotl
+% and \rotr macros need to be assisted with
+%     "ps2pdf -dAutoRotatePages=/None lecture-11.ps lecture-11.pdf"
+% in order not to also rotate the page containing the rotated table as such.
+%
+\newbox\tablebox
+\newbox\rotatedbox
+\newdimen\tablewidth
+\newdimen\tableheight
+\newdimen\rotdimen
+\def\vspec#1{\special{ps:#1}}
+\def\rotstart#1{%
+  \vspec{gsave currentpoint currentpoint translate
+    #1 neg exch neg exch translate}}
+\def\rotfinish{%
+  \vspec{currentpoint grestore moveto}}
+\def\rotr#1{% Rotate ninety degrees clockwise ("right").
+  \rotdimen=\ht#1
+  \advance\rotdimen by\dp#1
+  \hbox to\rotdimen{%
+    \hskip\ht#1
+    \vbox to\wd#1{%
+      \rotstart{90 rotate}%
+      \box#1\vss}%
+    \hss}%
+  \rotfinish}
+\def\rotl#1{% Rotate ninety degrees counterclockwise ("left").
+  \rotdimen=\ht#1
+  \advance\rotdimen by\dp#1
+  \hbox to\rotdimen{%
+    \vbox to\wd#1{%
+      \vskip\wd#1
+      \rotstart{270 rotate}%
+      \box#1\vss}%
+    \hss}%
+  \rotfinish}
+
+\setbox\tablebox=\vbox{%
+  {
+    \newdimen\hcellpad
+    \newdimen\vcellpad
+    \hcellpad=4pt
+    \vcellpad=4pt
+    \offinterlineskip
+
+    \halign{%
+  \vrule
+  \hbox to 58pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 50pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule&
+  \hbox to 104pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule&
+  \hbox to 104pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule&
+  \hbox to 104pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule&
+  \hbox to 104pt{\hskip\hcellpad
+    \vbox{\vskip\vcellpad\hbox to 96pt{\hss#\hss}\vskip\vcellpad}%
+    \hskip\hcellpad}
+  \vrule\cr
+  \noalign{\hrule}
+  {}
+    & {\bf Gravitation}
+    & {\bf Elektrostatik}
+    & {\bf Magnetostatik}
+    & {\bf Elektrodynamik} \cr
+  \noalign{\hrule}
+  F{\"a}lt
+    & ${\bf g}=-\nabla\phi_{\rm g}$
+    & ${\bf E}=-\nabla\phi$
+    & ${\bf B}=\nabla\times{\bf A}$
+    & $
+        \eqalign{
+          {\bf E}&=-\nabla\phi-{{\partial{\bf A}}\over{\partial t}},\cr
+          {\bf B}&=\nabla\times{\bf A}\cr
+        }
+      $\cr
+  \noalign{\hrule}
+  Kraft
+    & ${\bf F}_{\rm g}=m{\bf g}$
+    & ${\bf F}_{\rm e}=q{\bf E}$
+    & ${\bf F}_{\rm m}=q{\bf v}\times{\bf B}$
+    & ${\bf F}_{\rm em}=q({\bf E}+{\bf v}\times{\bf B})$ \cr
+  \noalign{\hrule}
+  Arbete
+    & $W_{\rm g}=-m(\phi_2-\phi_1)$
+    & $W_{\rm e}=-q(\phi_2-\phi_1)$
+    & $W_{\rm m}=0$
+    & $W_{\rm em}=\int{\bf E}\cdot d{\bf l}$ \cr
+  \noalign{\hrule}
+  Invarians
+    &
+    &
+    &
+    & \cr
+  \noalign{\hrule}
+  Integralform
+    & $\displaystyle\phi_{\rm g}=\iiint
+      {{\rho_{\rm g}({\bf x}')}\over{|{\bf x}-{\bf x}'|}}\,dV'$
+    & $\displaystyle\phi=\iiint
+      {{\rho({\bf x}')}\over{|{\bf x}-{\bf x}'|}}\,dV'$
+    & $\displaystyle{\bf A}=\iiint
+      {{{\bf J}({\bf x}')}\over{|{\bf x}-{\bf x}'|}}\,dV'$
+    & $
+        \eqalign{
+          \phi&=\iiint
+            {{\rho({\bf x}',t')}\over{|{\bf x}-{\bf x}'|}}\,dV'\cr
+          {\bf A}&=\iiint
+            {{{\bf J}({\bf x}',t')}\over{|{\bf x}-{\bf x}'|}}\,dV'\cr
+          t'&=t-|{\bf x}-{\bf x}'|/c \cr
+        }
+      $ \cr
+  \noalign{\hrule}
+  Energi
+    & $\displaystyle U_{\rm g}=-{{1}\over{8\pi G}}\iiint|{\bf g}|^2\,dV'$
+    & $\displaystyle U_{\rm e}=-{{\varepsilon_0}\over{2}}
+      \iiint{\bf E}\cdot{\bf D}\,dV'$
+    & $\displaystyle U_{\rm m}=-{{1}\over{2\mu_0}}
+      \iiint{\bf B}\cdot{\bf H}\,dV'$
+    & $\displaystyle U_{\rm em}=U_{\rm e}+U_{\rm m}$ \cr
+  \noalign{\hrule}
+    }
+  }
+}
+
+\centerline{\rotl\tablebox} % The rotated table
+\bigskip
+\vfill\eject
+
 \section{Kopplingen till {\"a}mnet f{\"o}r dagens f{\"o}rel{\"a}sning}
 Med h{\"a}nvisning till resonemanget ovan kring en rent mekanisk potential,
 s{\aa} vet vi att den potentiella energins referensniv{\aa} {\"a}r godtycklig
@@ -16929,11 +17075,12 @@ av de retarderade potentialerna som bist{\aa}r med l{\"o}sningarna.
 \sidx{Coulomb-villkoret}[Gauge-transformation]
 \sidx{Coulomb-villkoret}[V{\aa}gekvationer f{\"o}r potentialer]
 \sidx{Coulomb-villkoret}[{\"O}gonblicklig skal{\"a}r potential]
-Vi passar p{\aa} att sammanfatta en j{\"a}mf{\"o}relse mellan Lorenz- och Coulomb-villkoren
-i Tabell~1.
+Vi passar p{\aa} att sammanfatta en j{\"a}mf{\"o}relse mellan Lorenz- och
+Coulomb-villkoren
+i Tabell~2.
 \bigskip
 \noindent
-{\bf Tabell 1}. Sammanfattning av egenskaper hos Lorenz-\numberedfootnote{%
+{\bf Tabell 2}. Sammanfattning av egenskaper hos Lorenz-\numberedfootnote{%
   Lorenz-villkoret {\"a}r uppkallat efter den danske fysikern {\it Ludvig
   Lorenz} (1829--1891), inte Hendrik Antoon Lorentz (1853--1928).}
 och Coulomb-villkoren.

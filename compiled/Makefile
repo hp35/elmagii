@@ -6,10 +6,11 @@
 # Copyright (C) 2026 under GPL 3.0, Fredrik Jonsson
 #
 PROJECT = elmagii-complete
-TEX    = tex
-MKIDX  = makeindex
-DVIPS  = dvips
-PS2PDF = ps2pdf
+TEX     = tex
+MKIDX   = makeindex
+DVIPS   = dvips
+PS2PDF  = ps2pdf
+PDFOPTS =-dAutoRotatePages=/None
 
 LECTNUMS := $(shell printf "%02d " $$(seq 0 12))
 LECTURES := $(foreach n,$(LECTNUMS),../lect-$(n)/lecture-$(n).tex)
@@ -506,7 +507,7 @@ compile-book:
 	@echo "DVI file for $(PROJECT).tex written to $(PROJECT).dvi."
 	$(DVIPS) -D1200 -ta4 $(PROJECT).dvi -o $(PROJECT).ps
 	@echo "PostScript file for $(PROJECT).dvi written to $(PROJECT).ps."
-	@$(PS2PDF) $(PROJECT).ps $(PROJECT).pdf
+	@$(PS2PDF) $(PDFOPTS) $(PROJECT).ps $(PROJECT).pdf
 	@echo "PDF file for $(PROJECT).ps written to $(PROJECT).pdf."
 
 recompile-all-from-scratch:
